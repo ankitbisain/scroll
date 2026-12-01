@@ -1,0 +1,1371 @@
+[
+  {
+    "link": "https://arxiv.org/pdf/2611.38383v1",
+    "categories": [
+      "math.QA",
+      "math-ph",
+      "math.SG"
+    ],
+    "authors": [
+      "Wenda Fang"
+    ],
+    "title": "Filtered $R$-Matrices: PBW Quantization and Integrable Systems",
+    "abstract": "We introduce filtered $R$-matrices for nonlinear Lie algebras and nonlinear Lie conformal algebras and prove a splitting theorem in each setting. For the subregular Slodowy slice in $\\mathfrak{sl}_3$, we construct finite and chiral PBW quantizations of non-splitting $R$-deformations and obtain commuting quantum Hamiltonians for the RDW system. At a suitable specialization, the quantum RDW Hamiltonian yields the quantum spectral equation of the periodic $A_2$ Toda chain. The corresponding irregular $\\mathrm{SL}_3$-oper supports the conjectural link between the RDW system and wild Hitchin system.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38362v1",
+    "categories": [
+      "math.OC",
+      "cs.LG"
+    ],
+    "authors": [
+      "Haichen Hu",
+      "David Simchi-Levi"
+    ],
+    "title": "Beyond Second-Order Stationarity: Finding Local Minimax Points with Gradient and Comparison Oracles",
+    "abstract": "We study first-order methods for finding local minimax optima of smooth nonconvex-nonconcave objectives. We provide a partial resolution of the open problem posed by Chae et al. (2023) for nondegenerate calm local minimax points (Ma et al., 2025). Calmness bounds the maximizer's response radius proportionally to the minimizer's perturbation radius. We develop the Comparison-Augmented Gradient Descent Ascent $\\texttt{CA-GDA}$ algorithm, which combines first-order gradient updates with zeroth-order function comparisons. Each comparison can be implemented using two function-value evaluations, so the algorithm is implementable with the standard first-order oracle. We prove local convergence to every nondegenerate calm local minimax point, including non-strict optima with singular maximizer Hessians. Convergence is geometric after finitely many restarts. If every stationary point is nondegenerate and at least one calm local minimax point exists, we further establish almost-sure convergence of the entire iterate sequence to a calm local minimax point from any nonstationary initialization. These results establish attraction to every point in the desired solution class and, under the global assumptions, convergence exclusively to that class. The guarantees therefore go beyond second-order stationarity: they identify local minimax optima themselves, rather than merely stationary points satisfying second-order necessary conditions.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38354v1",
+    "categories": [
+      "math.CO",
+      "cs.DM",
+      "math.PR"
+    ],
+    "authors": [
+      "Yumou Fei"
+    ],
+    "title": "Improved Almost-Periodicity Bounds and the Bogolyubov--Ruzsa Lemma",
+    "abstract": "The celebrated work of Sanders (\\textit{Analysis \\& PDE}, 2012), building on the almost-periodicity argument of Croot and Sisask (\\textit{GAFA}, 2010), showed that if $A\\subseteq\\mathbb{F}_2^n$ has density $\u03b1>0$, then $2A-2A$ contains a linear subspace of codimension $O(\\log(2/\u03b1)^4)$. In this paper, we improve this upper bound on the codimension to $O(\\log(2/\u03b1)^3)$.\n  The main conceptual idea behind our proof is to maintain a distribution of almost-periods, instead of a set of almost-periods, in the argument of Croot and Sisask. This leads to a martingale structure in the subsequent convolution bootstrapping step, and the ``unbiased'' nature of the martingale saves a factor of $\\log(2/\u03b1)$ in the codimension bound.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38352v1",
+    "categories": [
+      "math.CO"
+    ],
+    "authors": [
+      "\u017darko Ran\u0111 elovi\u0107"
+    ],
+    "title": "Sublinear Bounds for Hat Guessing Numbers on Bipartite Graphs and Directed Blow-ups",
+    "abstract": "Consider a game in which players are placed at the vertices of a graph, each wearing a hat of one of $q$ possible colours. Each player can see the hats of their neighbours but not their own, and the players simultaneously guess the colours of their own hats. The hat-guessing number of the graph is the largest $q$ for which the players have a strategy that guarantees at least one correct guess, regardless of the assignment of hats. Gadouleau and Georgiou showed that the hat-guessing number of the complete bipartite graph $K_{n,n}$ is at most $n+1$. We show that it is in fact at most $(1+o(1))n/\\log\\log n$, hence proving a conjecture of He, Ido and Przybocki for sufficiently large $n$. More generally, we show that the hat-guessing number $\\mathrm{HG}(K_{m,n})=o(m)$ whenever $m\\leq n$ and $\\log n=o(m)$, as $m\\to\\infty$. We extend our results to certain classes of directed graphs, including blow-ups of directed cycles of arbitrary length. We also show that the leading asymptotic term in our bound cannot be improved within the probabilistic framework used in this paper.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38340v1",
+    "categories": [
+      "math.AG",
+      "math.AC"
+    ],
+    "authors": [
+      "Michael Chitayat"
+    ],
+    "title": "Counterexamples to Zariski Cancellation in characteristic zero in every dimension at least four",
+    "abstract": "A recent OpenAI preprint constructs an integral complex affine fourfold $X$ with $X\\times\\mathbb{A}^1\\cong\\mathbb{A}^5$ and $X\\not\\cong\\mathbb{A}^4$. We modify and extend their argument to obtain, for every $m \\geq 1$ and every field $\\mathbf{k}$ of characteristic zero, an integral affine hypersurface $X_m$ of dimension $m+3$ with $X_m\\times\\mathbb{A}^1\\cong\\mathbb{A}^{m+4}$ and $X_m\\not\\cong\\mathbb{A}^{m+3}$. Polynomials that define such $X_m$ are given explicitly.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38306v1",
+    "categories": [
+      "math.NT"
+    ],
+    "authors": [
+      "Morley Davidson"
+    ],
+    "title": "Linear bounds and restricted moments in Waring's problem",
+    "abstract": "We prove $G(k) < 6.873k$ for every positive integer $k$ and $\\limsup_{k \\to \\infty} G(k)/k \\le 6.87205868$. For eighth and ninth powers we obtain $G(8) \\le 38$ and $G(9) \\le 44$. We estimate moments of Weyl sums over integers with marked prime factors by bounding the sum of squared large values on each fibre of a power map. Vinogradov's mean value theorem and arithmetic van der Corput transformations control the resulting Gram matrices. For $k = 2^j$, $j \\ge 3$, we obtain $G_1(k) = 4k$ and compute the density of the represented integers for a range of smaller numbers of summands. At the same linear threshold as for $G(k)$, the roots can be squarefree with a common number of prime factors. A reciprocal exponent sum of $6.873$ suffices to represent all large integers by mixed powers. In particular, the number of consecutive exponents needed, starting at $k$, has order $k$. For large $k$ we obtain $\\min_{1 \\le n \\le P} \\|\u03b1n^k\\| \\le P^{-1/(12.04k)}$ uniformly for real $\u03b1$. Finally, $\\gg A^{0.91709477}$ integers up to $A$ have a growing number of representations by three positive cubes with distinct squarefree roots. The full weighted Hooley-Manin asymptotic would give lower density greater than $0.09521$ for sums of three positive cubes.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38290v1",
+    "categories": [
+      "math.RA",
+      "math.GR"
+    ],
+    "authors": [
+      "Ualbai Umirbaev"
+    ],
+    "title": "Wild Automorphisms of Free Metabelian Lie and Associative Algebras",
+    "abstract": "We show that the Chein automorphism $\u03c4=(x_1+[[x_2,x_3],x_1],x_2,\\ldots,x_n)$ of the free metabelian Lie algebra of rank $n\\geq 3$ over an arbitrary field $K$ is wild. We also prove that the Chein automorphisms $\u03c3=(x_1+[x_2,x_3]x_1,x_2,\\ldots,x_n)$ and $\u03c4$ of the free metabelian associative algebra of rank $n\\geq 3$ over $K$ are wild.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38251v1",
+    "categories": [
+      "math.CO",
+      "math.MG"
+    ],
+    "authors": [
+      "Domenico Frijio"
+    ],
+    "title": "Quantitative Haj\u00f3s Theory and Sharp Stability of Lattice Cube Tilings",
+    "abstract": "Let $Q_n=[-1/2,1/2]^n$, let $X_n$ be the moduli space of unimodular lattices in $\\mathbb{R}^n$, and define cube-overlap energy by summing the covariogram of $Q_n$ over nonzero lattice vectors. This continuous proper exhaustion vanishes exactly on the compact lattice cube-tiling locus $\\mathcal{T}_n$. The principal result is the sharp quantitative Haj\u00f3s theorem $\\operatorname{dist}_{X_n}(\u039b,\\mathcal{T}_n)\\le C_n\\mathcal{E}_n(\u039b)^{1/n}$ on a small energy sublevel in every dimension $n\\ge2$, with optimal exponent $1/n$. The proof uses a fixed-window multiplicity discrepancy. After an endpoint-order subdivision it is a positive sum of rectangular atom volumes, each a product of at most $n$ affine gaps. Hypergraph blocker duality and Hoffman's error bound yield the required $n$-th power estimate. The paper also develops the global and local structure of $\\mathcal{T}_n$, a union of $n!$ compact unipotent nilmanifolds. At every tiler, covolume-one coordinate sections form the ideal lattice of a canonical incidence poset. The incident Haj\u00f3s branches are exactly the linear extensions of this poset. Every finite poset occurs in this way. A squarefree rooted-circuit ideal governs the reduced branch scheme: its multiplicity counts linear extensions, while its log-canonical threshold equals its codimension. At every tiler, overlap is two-sided comparable with the rooted-circuit gauge. A block-squarefree rigidity argument eliminates signed contact cancellations and identifies the optimal local exponent as the reciprocal of the longest rooted circuit. At the standard lattice this sharpens to an exact directed-cycle normal form. Finally, Parseval identifies overlap with a dual sinc-square energy, whose normalized mass escapes every finite window along sharp cyclic families.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38222v1",
+    "categories": [
+      "math.DS",
+      "math.AG",
+      "math.CO"
+    ],
+    "authors": [
+      "Francisco Ponce Carrion",
+      "Seth Sullivant"
+    ],
+    "title": "Input-output equations for linear compartmental models with multiple outputs",
+    "abstract": "Linear compartmental models are linear systems of ODEs that have an associated graphical structure which is often obtained from biological models. Structural identifiability of a model assesses whether one can recover the unknown parameters of a model from input-output data. In order to address this question, we study the set of input-output equations of a linear compartmental model. In this work, we provide an algorithm to find input-output equations where the user can specify what are the orders of the derivatives of the input-output variables that appear. We then study which of the lists of prescribed orders are viable depending on the graphical structure that defines the linear compartmental model.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38205v1",
+    "categories": [
+      "math.AP"
+    ],
+    "authors": [
+      "Igor Buchowiec"
+    ],
+    "title": "A simplified proof of rigidity for the four gradient problem",
+    "abstract": "We provide a modified proof of rigidity for the four gradient problem due to Chleb\u00edk and Kirchheim (2002). It concerns an inclusion $Du(x)\\in\\mathcal{K}$ for almost every $x\\in\u03a9$, a Lipschitz function $u$, a bounded domain $\u03a9\\subset\\mathbb{R}^n$ and a four-element set $\\mathcal{K}\\subset\\mathbb{R}^{m\\times n}$ without rank-one connections for $m,n>1$. Rigidity means that every solution $u$ satisfies $Du=\\mathrm{const}$ a.e. The original proof relies on the regularity theory of solutions to elliptic-type Monge--Amp\u00e8re equations. Our proof omits the argument based on the regularity theory of Monge--Amp\u00e8re equation and instead uses only \u0160ver\u00e1k's convexity theorem.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38200v1",
+    "categories": [
+      "math.CO"
+    ],
+    "authors": [
+      "Sharareh Alipour",
+      "Amir Jafari",
+      "Saeed Shaebani"
+    ],
+    "title": "Generalized Kneser hypergraphs and a new variant of colorability defect",
+    "abstract": "Dol'nikov and K{\u0159}{\u00ed}{\u017e} introduced the notion of $r$-colorability defect of hypergraphs in order to provide a strong and sharp lower bound for the chromatic number of general Kneser hypergraphs ${\\rm KG}^r({\\mathcal F})$.\n  \\noindent Given a hypergraph ${\\mathcal F}$ together with a nonnegative integer $s$ such that $s<|F|$ for all hyperedges $F$ in $E({\\mathcal F})$, one defines a more general Kneser hypergraph ${\\rm KG}^r({\\mathcal F}, s)$ with vertex set $E({\\mathcal F})$ whose hyperedge set consists of all $r$-subsets $\\{A_1, A_2, \\dots , A_r\\}$ such that $|A_i\\cap A_j|\\le s$ for all $1\\le i<j\\le r$.\n  \\noindent In this paper, we generalize Dol'nikov and K{\u0159}{\u00ed}{\u017e}'s result by introducing the notion of complementary colorability defect of hypergraphs and providing a lower bound for $\u03c7({\\rm KG}^p({\\mathcal F} , s))$ for prime numbers $p$ by means of the celebrated ${\\mathbb Z_p}$-Tucker Lemma. Our result, also extends Daneshpajouh's lower bound for $\u03c7({\\rm KG}^r(n , k , s))$.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38186v1",
+    "categories": [
+      "math.CO",
+      "math.GR",
+      "math.GT"
+    ],
+    "authors": [
+      "Amir Saki",
+      "Usef Faghihi"
+    ],
+    "title": "Almost all finite racks and quandles are 2-reductive",
+    "abstract": "Vojt\u011bchovsk\u00fd and Yang asked whether the proportions of $2$-reductive racks and quandles of order $n$, counted up to isomorphism, have limits as $n$ tends to infinity. We prove that both limits are $1$. More precisely, for some constant $c>0$ and all sufficiently large $n$, the proportion of racks of order $n$ whose inner automorphism group has an orbit of size at least three is at most $2^{-cn}$. The same bound holds for quandles.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38182v1",
+    "categories": [
+      "math.CA"
+    ],
+    "authors": [
+      "Amy Tierney"
+    ],
+    "title": "Wigner Representations and Weighted $L^2$ Inequalities for the Fourier Extension Operator for Curves",
+    "abstract": "For a non-degenerate smooth curve $S$ in $\\mathbb{R}^n$, we prove a Wigner representation for its associated Fourier extension operator: $|Eg|^2 =X_{2k}^*W_{2k}g$. Here $X_{2k}$ is a restriction of the $X$-Ray transform via the $2k$-th Frenet vector, and $W_{2k}$ is a new curve-carried Wigner transform. When $S$ is the helix, we additionally construct a representation in terms of a restriction of the $\\lfloor n/2 \\rfloor$-plane transform. Consequently, we derive weighted $L^2$ inequalities for the extension operator for the curve. Explicitly, we prove Sobolev--Mizohata--Takeuchi inequalities and Mizohata--Takeuchi-type inequalities for orthonormal families of functions.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38136v1",
+    "categories": [
+      "math.NT",
+      "math.RT"
+    ],
+    "authors": [
+      "Baiying Liu"
+    ],
+    "title": "On a complete written proof of the Riemann Hypothesis",
+    "abstract": "In this paper, we show that every nontrivial zero of $\u03b6(s)$ has real part 1/2. The proof follows Sernau's shorter arrangement of the Alp\u00f6ge construction. We provide a complete written account of the proof, relying solely on results from the existing mathematical literature, without reference to any part of the Lean formalization.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38476v1",
+    "categories": [
+      "math.FA",
+      "math.CA"
+    ],
+    "authors": [
+      "Zi-Jian Song",
+      "Wei-Jie Wang"
+    ],
+    "title": "Fuglede's conjecture holds on $\\mathbb{Z}_{p^a q^b}$",
+    "abstract": "Let $p,q$ be distinct primes and let $a,b$ be positive integers. We prove that every nonempty spectral subset of $\\mathbb{Z}_{p^a q^b}$ tiles the group. Together with the known tiling-to-spectral implication, this establishes Fuglede's conjecture on $\\mathbb{Z}_{p^a q^b}$. We work within Malikiosis's reduction to a maximal spectral pair at a minimal counterexample modulus. Weighted character projections give a denominator restriction on residue proportions, and the cyclotomic zeros give a second restriction on their differences. These restrictions force uniformity modulo $q$ through the initial $p$-levels, in contradiction with absorption-freeness.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38090v1",
+    "categories": [
+      "math.LO",
+      "math.GN"
+    ],
+    "authors": [
+      "Zihao Guo"
+    ],
+    "title": "A topological characterization of universally Baire sets in ZF",
+    "abstract": "In ZF we prove that a set of reals whose continuous preimages have the Baire property in all spaces with a regular open base admits absolutely complementing ordinal trees for each set forcing. This gives the converse of a lemma of Larson, Sargsyan, and Wilson. For each forcing we construct one completely ultrametrizable test space, independently of the set of reals. A Baire decomposition on this space determines families of finite extensions in a complete Boolean algebra. Whenever the supremum of such a family leaves a nonzero remainder, that remainder lies outside the current subalgebra. A Hartogs recursion then produces a well-orderable subalgebra in which all the required suprema are exact. Its finite histories supply the labels of both trees.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38082v1",
+    "categories": [
+      "math.AP",
+      "math.DG"
+    ],
+    "authors": [
+      "Sergey E. Stepanov"
+    ],
+    "title": "The Landau-Rayshudhuri equation and the geometry of finite-time singularities in Navier-Stokes flows",
+    "abstract": "We investigate the geometry of the unit velocity direction in the finite-time blowup solution of the forced three-dimensional incompressible Navier-Stokes equations constructed by OpenAI in September 2026. Using the spatial Landau-Raychaudhuri equation and the preserved axial data of that construction, we obtain exact rates of divergence of transverse rotation and expansion at the singular point. The deformation-to-rotation ratio tends to zero there, and the divergence of the streamline curvature vector is asymptotically the negative of the squared transverse rotation. We express the pressure Laplacian in terms of these geometric invariants and establish its leading axial asymptotics. In an inner profile region we prove divergence of the transverse shear, while in the exact azimuthal exterior we establish a sharp local space-time integrability threshold for streamline curvature. Weighted geometric identities, valid without nonvanishing-speed assumptions, explain why these singularities are compatible with finite integrated viscous dissipation. The results are geometric consequences of the cited construction, not an independent proof of blowup or a new general regularity criterion.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38062v1",
+    "categories": [
+      "math.CO",
+      "cs.IT",
+      "math.NT"
+    ],
+    "authors": [
+      "Chunyan Qin"
+    ],
+    "title": "Unimodality of the $q$-super Catalan polynomials",
+    "abstract": "We prove Allen's conjecture that the $q$-super Catalan polynomial $A_{m,n}(q)=[2m]_q![2n]_q!/([m]_q![n]_q![m+n]_q!)$ is unimodal for all nonnegative integers $m,n$. If $N=\\max(m,n)\\ge1000$, its coefficients increase strictly from degree $N$ to $\\lfloor(m^2+n^2-mn)/2\\rfloor$. The proof combines a positive recurrence with uniform Fourier estimates for adjacent coefficient differences and exact finite calculations.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38060v1",
+    "categories": [
+      "math.CO",
+      "math.DS"
+    ],
+    "authors": [
+      "Nikita Kalinin"
+    ],
+    "title": "Straight boundary segments in the limiting shapes of Abelian sandpiles",
+    "abstract": "Consider the Abelian sandpile on $\\mathbb Z^2$ with $n$ grains added at the origin to a constant integer background $h\\le2$. Let $K$ be any Hausdorff subsequential limit of the toppled sets rescaled by $n^{-1/2}$. We prove that at the outermost point of $K$ on each coordinate half-axis $K$ agrees locally with a closed half-plane. Thus the boundary contains a straight segment about each of these four points and therefore cannot be a circle.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38054v1",
+    "categories": [
+      "math.GM"
+    ],
+    "authors": [
+      "Shazali Abdalla Fadul"
+    ],
+    "title": "On The Extensions of the Binomial theorem And Properties Of The Binomial Coefficient",
+    "abstract": "In this study we used an algebraic method that uses elementary algebra and the binomial theorem. Using this method, several results have been proven, which are considered an extension of the binomial theorem; the polynomial theorem $L_n(x,y,a)=V_n^{\\,n}(x,y,a)+S_n(x,y)$. It has several properties, for example: if $a=1$ then $V_n^{\\,n}(x,y,a)=0$, therefore $L_n(x,y,a)=S_n(x,y)$. From the results we obtained, if $a\\in\\mathbb{R}$ and $n$ is a positive integer, then\n  $$\\frac{(a^n-1)^2+2a^n-2-(a+1)^n(a^n-1)}{a}=-\\sum_{j=1}^{n-1}(a+1)^j\\sum_{k=1}^{j}\\binom{n}{k}(a-1)^k$$\n  In addition, we studied the properties of the binomial coefficient, in particular the relationship between the coefficients of the binomial theorem and the Euler function $\u03c6(n)$, where $n\\in\\mathbb{N}$, proving the existence of an analytical relationship possessed by the binomial coefficient. Combined with the Euler function, we prove that if $\\gcd(2,n)=1$ and $\u03c6(n)$ is the Euler function, then\n  $$\\sum_{\\substack{j\\ge 1\\\\ 1\\le j\\le \u03c6(n)-1\\\\ j\\text{ is odd}}}\\binom{\u03c6(n)}{j}3^{j}\\equiv 0 \\pmod{n\\,2^{\u03c6(n)-1}}$$\n  Moreover, we obtained several results on prime numbers of the form $ka^m+1$ (the work of H. C. Pocklington); these numbers have been generalized, as have the finite series. Also, in particular, the work of Zhi-wei Sun and E. Mortenson on the properties of binomial coefficients has been generalized and extended.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.37990v1",
+    "categories": [
+      "math.GM"
+    ],
+    "authors": [
+      "Oscar M. Perdomo"
+    ],
+    "title": "Improving the Round Taylor Method and an automatic procedure to solve ODEs with polynomial vector fields",
+    "abstract": "Validated integration already provides methods for certifying existence and bounding the error of numerical approximations to solutions of ordinary differential equations. We present a variation of the Round Taylor method, introduced by the author in 2019, with a compact formulation that is straightforward to implement. The method certifies existence of the solution throughout the computed time interval and provides a rigorous global error bound that accounts explicitly for the errors introduced by rounding the computed approximations at each step. For polynomial vector fields with rational coefficients, we give a self-contained presentation of standard interval-range bounds specialized to our setting, and an automatic validation procedure using exact rational arithmetic. This implementation does not require a specialized interval-arithmetic library. Given a target time, the procedure selects step sizes and computes error bounds, either certifying an approximation at that time or reporting the step at which certification stops. We include examples in one and two variables that can be followed by hand, a scalar computer example with certified error below $10^{-20}$, and a four-body problem. For the four-body example, we certify small residuals that give us evidence of the existence of a periodic motion.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38026v1",
+    "categories": [
+      "math.CO"
+    ],
+    "authors": [
+      "Xiaoxiang Yu",
+      "Federico Romaniello",
+      "Jianbing Liu",
+      "Rong-Xia Hao"
+    ],
+    "title": "The Heawood graph and the indicated domination game",
+    "abstract": "We study a problem of Bre\u0161ar et al. asking whether the indicated domination number equals the independence number for every bipartite graph. We show that the Heawood graph is a counterexample of minimum order among connected cubic bipartite graphs, having independence number seven and indicated and Grundy domination numbers both equal to eight, and we characterise it by a two-turn opening property. Using assemblies of vertex-deleted Heawood graphs, we construct connected cubic bipartite graphs where the difference between these parameters is arbitrarily large. Finally, we establish an improved linear upper bound for cubic graphs and bound the indicated domination number for the incidence graphs of finite projective planes.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38382v1",
+    "categories": [
+      "math.NT",
+      "math.CO"
+    ],
+    "authors": [
+      "Oleg Karpenkov",
+      "Anna Pratoussevitch",
+      "Rebecca Sheppard"
+    ],
+    "title": "On sums of angles in integer geometry",
+    "abstract": "In this paper we provide explicit formulae for angle summation in lattice geometry. The results are formulated in terms of sails of angles and their LLS-sequences.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38309v1",
+    "categories": [
+      "math.AP"
+    ],
+    "authors": [
+      "Anna L. Mazzucato",
+      "Dehua Wang",
+      "Weiqiang Wang",
+      "Yong Wang",
+      "Wei Wei"
+    ],
+    "title": "Validity of Steady Prandtl-Type Expansion in the Half-Plane with Strong Suction",
+    "abstract": "In this paper, a Prandtl-type expansion is justified and the vanishing viscosity limit is established for the two-dimensional steady incompressible Navier-Stokes equations in the half-plane with strong suction. Previous results on the Prandtl expansion with impermeable boundaries are valid for finite tangential length or infinite tangential length under additional assumptions on the Prandtl equations. Our result shows that strong suction prevents boundary-layer separation, allowing the expansion to hold globally in the tangential direction without any structural assumptions on the boundary-layer profiles. Two key ingredients of our proof are as follows: (1) A divergence-free multiplier involving a weight $y$ is constructed to obtain direct $L^2$ control of the remainder; (2) The singular terms involving the normal derivatives in the derivative estimates are controlled by Hardy-type inequalities derived by using the explicit exponential expression for the leading profile of the viscous boundary layer.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38130v1",
+    "categories": [
+      "math.OC"
+    ],
+    "authors": [
+      "Mikhail Karapetyants",
+      "Szil\u00e1rd Csaba L\u00e1szl\u00f3"
+    ],
+    "title": "Second-order dynamical systems with superlinear convergence rates",
+    "abstract": "This paper investigates a second-order dynamical system with variable coefficients designed for the minimization of smooth non-convex functions. We establish the convergence of the generated trajectories to a critical point of the objective function, provided that a regularization of the objective function satisfies the Kurdyka--\u0141ojasiewicz (KL) property. Furthermore, we derive convergence rates for both the trajectories and the objective function values in terms of the \u0141ojasiewicz exponent. We demonstrate that employing an unbounded damping term within the dynamical system significantly accelerates convergence compared to existing results in the literature. Specifically, we obtain superlinear convergence rates both for the trajectories $x(t)$ toward a critical point and for the potential energy $g(x(t))-\\min g$, as $t \\to +\\infty$. Notably, these results remain valid and directly applicable in the case of strongly convex objective functions.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38123v1",
+    "categories": [
+      "math.PR"
+    ],
+    "authors": [
+      "James D. Stein"
+    ],
+    "title": "The BlackwellCover Guessing Strategy for Arbitrary Probability Spaces",
+    "abstract": "The BlackwellCover Guessing Strategy is well known in the case where the guesser is confronted with two envelopes containing different sums of money. Guesser is allowed to open one and count the money in it and can then use a random variable to guess with success probability greater than one half which envelope contains the larger amount. It is less well known in the case where the guesser is trying to guess which of two coins has the greater heads probability. Guesser flips one, if it land heads guess that it has the larger heads probability, if it lands tails guess that the other coin has the larger heads probability. Both of these entail a single observation. We show that there is a similar BlackwellCover Guessing Strategy for arbitrary probability spaces, which enables guesser to guess which of two subsets in a \u03c3-field has the larger probability based on the observation of a random point in the sample space, thus potentially greatly expanding the range of applications of the Blackwell-Cover Guessing Strategy. We extend this result to the case where we are trying to guess which of N subsets in a \u03c3-field has the largest probability based on the observation of a random point in the sample space; we can guess correctly with probability > 1/N. We also examine two different well known two observation strategies in the case where we are trying to guess which of two subsets in the \u03c3-field has the larger probability. One yields exactly the same probability of a successful guess as the single observation guessing strategy. The other neither dominates nor is dominated by the single observation guessing strategy. As a result, there is no inherent advantage in making two observations rather than one.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38021v1",
+    "categories": [
+      "math.GM"
+    ],
+    "authors": [
+      "Alejandro Saavedra Nieves"
+    ],
+    "title": "Toll Allocation in General Transportation Networks",
+    "abstract": "The allocation of transportation revenues among the infrastructure segments used by travellers is a relevant problem for the economic management of transportation networks. Existing approaches, such as the Segments Equal Sharing (SES) rule, address this problem in linear highway structures, but do not explicitly account for the more complex topologies found in general networks. This paper extends the highway toll allocation problem to general networks and introduces the Generalized Segments Equal Sharing (GSES) rule. Under this rule, the revenue generated by each journey is distributed equally among the segments belonging to the path used, and the allocation to each segment is obtained by aggregating its shares across all journeys. We provide two axiomatic characterizations of the proposed rule based on natural properties in this context. We also establish that GSES coincides with the Shapley value of an associated segments allocation game, providing a cooperative game-theoretic foundation for the rule.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.37979v1",
+    "categories": [
+      "math.GM"
+    ],
+    "authors": [
+      "Sweta Kaman"
+    ],
+    "title": "Hallucination detection in retrieval-augmented language models by Z-number evidence fusion on concept networks",
+    "abstract": "Retrieval-augmented large language models are increasingly used in engineering and industrial information systems, yet they still produce hallucinations: statements that their retrieved sources do not support. Detecting these faults automatically is a verification and validation problem for artificial intelligence software. Contribution in artificial intelligence: we propose the Z-number forma mentis network (Z-FMN), a training-free approximate-reasoning detector that turns each answer into a network of concepts and syntactic links and attaches to every concept and link a Z-number whose reliability part is a subjective-logic opinion. Cumulative fusion combines three evidence sources, the generator's confidence across resampled answers, natural language inference against the source and consistency with the resamples, so that each source counts in proportion to the evidence it carries. Application in engineering: Z-FMN acts as a claim-level fault monitor that ranks the links of an answer for human review. On all 1,350 test answers of three open models in the public RAGTruth dataset, it detects hallucinated links with an area under the receiver operating characteristic curve of 0.793, ahead of SelfCheckGPT by 0.068 and of source entailment by 0.026, and within 0.009 of a supervised model, without any training. A reviewer who checks the riskiest 20% of links finds 60% of the hallucinated ones, against 50% with SelfCheckGPT. The uncertainty of the fused opinion also separates contradicted from invented content. We release a concept- and link-level benchmark of 273,456 labelled elements with all scores and code.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38356v1",
+    "categories": [
+      "math.CO"
+    ],
+    "authors": [
+      "Luis Manuel Rivera"
+    ],
+    "title": "On the parity of kth roots of permutations",
+    "abstract": "In every symmetric group $S_n$ with $n\\ge2$, even and odd permutations are equinumerous, but the $k$th roots of a given permutation rarely are. Let $k$ be even and let $\u03c3$ be a permutation with $k$th roots and $c_1$ fixed points. We show that $\u03c3$ has as many even as odd $k$th roots if and only if $T_k(c_1)=0$, where $T_k(c)$ is the signed number of solutions of $x^k=1$ in $S_c$; in particular, the cycles of length at least $2$ play no role. Congruences for $T_k$ modulo odd primes, together with St\u00f8rmer's theorem on consecutive smooth numbers, show that $T_k$ has only finitely many zeros; we conjecture that $T_k(c)=0$ implies $c(c-1)\\mid k$, and prove this for $c\\le40$. We also characterize the permutations whose $k$th roots all have the same parity, and hence the $k$th powers in the alternating group, and derive exact periodicity properties of the proportion of $m$th powers in $A_n$ when $m$ is a prime power.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38345v1",
+    "categories": [
+      "math.AP"
+    ],
+    "authors": [
+      "Tamirat T. Dufera",
+      "Sergey E. Mikhailov",
+      "Rida T. Redi"
+    ],
+    "title": "Evolution Parametrix and Parametrix-Based Volume and Layer Potentials for the Nonstationary Variable-Coefficient Heat Equation",
+    "abstract": "We construct a space-time parametrix (Levi function) for a linear nonstationary heat equation with a variable coefficients. First, we prove that the associated remainder distribution can be identified with a locally integrable function. Then, we establish that the parametrix-based potentials for the variable-coefficient heat equation, namely, the initial, Newtonian, single-layer, and double-layer potentials can be expressed in terms of their well-known counterparts for the constant-coefficient heat equation. Such relations give a possibility for a subsequent analysis of the mapping properties of parametrix-based potentials.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38310v1",
+    "categories": [
+      "math.NT"
+    ],
+    "authors": [
+      "Morley Davidson"
+    ],
+    "title": "Efficient differencing and linear bounds in the Waring-Siegel problem",
+    "abstract": "Let $G_K(k)$ be the Waring number for totally positive summands in a number field $K$, and let $H_K(k)$ be the corresponding primitive local width. We prove that $G_K(k) \\le \\max\\{H_K(k),\\lfloor 6.873k \\rfloor\\}$ for every field and every $k \\ge 3$. For each fixed field the limiting upper ratio to $k$ is at most $6.872059$. Uniformly over all fields one has $H_K(k) \\ll k \\log(2k)$. We determine how often the local width exceeds a prescribed fraction of $k$. An extension of efficient differencing to fractional ideal lattices gives leading coefficient one in the historical $k \\log k$ estimate for every class number. Seven cubes suffice in every number field. Four cubes have exact relative density $(23/27)^m$, where $m$ is the number of triadic places of cubic width five. The quartic, octic and nonic bounds are $16$, $38$ and $44$. For arithmetic progressions of mixed exponents we give an explicit number of summands and a necessary and sufficient finite-place condition.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38307v1",
+    "categories": [
+      "math.CO",
+      "math.MG"
+    ],
+    "authors": [
+      "Danila Cherkashin",
+      "Vsevolod Voronov"
+    ],
+    "title": "Exact chromatic numbers of small spheres",
+    "abstract": "We prove that the unit-distance graph on the sphere $S^{n-1}(r) \\subset \\mathbb{R}^n$ has chromatic number at least $n+1$ for every $n \\geq 3$ and $r>1/2$; for $r \\leq r_\u0394(n)$ this bound is tight. From a topological point of view this result means that for $d$ smaller than the diameter the closedness condition in the Hopf covering theorem for the sphere can be omitted.\n  Then for each such sphere we prove the existence of a finite $(n+1)$-chromatic graph that admits a unit-distance realization on the image of every sufficiently small continuous perturbation of the sphere.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38301v1",
+    "categories": [
+      "math.RA"
+    ],
+    "authors": [
+      "Viktor Lopatkin"
+    ],
+    "title": "Derivations of Leavitt path algebras: normal forms, multiplier extensions and growth",
+    "abstract": "We give explicit coordinates for the derivation Lie algebra of a row-finite Leavitt path algebra over a commutative coefficient ring. Every derivation is uniquely the sum of a commutator with a zero-diagonal, row-and-column-finite corner matrix and a derivation parametrized by the regular vertex corners. These coordinates identify ordinary inner derivations, compute the Lie bracket, and yield a short exact sequence separating multiplier-implemented outer classes from the remaining path parameters. For finite graphs, we construct an integral normal form for the first Hochschild cohomology: mixed relations admit an explicit contraction, and the residual relations are incidence matrices reduced by spanning forests. The reduction records inner implementers and commutes with extension of scalars. Over any field, the degree-zero component is finite-dimensional if and only if the Leavitt path algebra has Gelfand--Kirillov dimension at most two. In this case all homogeneous dimensions are uniformly bounded and eventually periodic. Infinite examples include finitary matrix algebras and embeddings of products of matrix Lie algebras modulo their direct sums. We also give a precise comparison with the author's earlier derivation formulas and correct several conclusions concerning innerness, infinite graphs, and extension to graph \\(C^*\\)-algebras.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38293v1",
+    "categories": [
+      "math.NA",
+      "math.OC"
+    ],
+    "authors": [
+      "Samuel F. Potter"
+    ],
+    "title": "Fast Construction of Efficient Cut Cell Quadratures",
+    "abstract": "Accurate quadrature on cut cells is a recurring difficulty in high-order immersed and interface methods, where meshing can be both expensive and fragile. Optimization-based formulations provide an alternative: they are fast, avoid meshing entirely by requiring only samples inside the cut cell, and apply to a wide class of domains, including but not limited to level set representations. This survey develops the moment-matching viewpoint underlying these formulations and organizes a family of methods into a unified \"quadrature toolbox\". These include approaches based on least squares, Steinitz elimination, nonnegative least squares, Xiao-Gimbutas elimination, Newton iteration, basis pursuit, and linear programming. Within this framework, several refinements of existing methods and a few new heuristics appear naturally. These include a new proof of the positivity of least squares quadrature rules for a fine enough grid, a simplified form of Steinitz elimination with improved asymptotic behavior, observations about stabilized nonnegative least squares, and a clarification of the relationship between basis pursuit and Ryu-Boyd quadrature. We also describe two practical warm starts for Newton's method based on the first primal or dual iterates of a primal-dual interior-point method applied to the Ryu-Boyd LP. In one dimension, the dual strategy reduces to locating critical points of a related Legendre polynomial, suggesting how structural descriptions of this sort might extend to higher dimensions. Overall, the optimization viewpoint clarifies how to construct fast, robust, high-order quadrature rules without relying on meshing, and provides a common language for comparing and combining a broad set of techniques.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38265v1",
+    "categories": [
+      "math.LO"
+    ],
+    "authors": [
+      "Yongge Wang"
+    ],
+    "title": "Incompatibility and the existential theory of the $K$-degrees",
+    "abstract": "Two reals are \\emph{compatible} if they have a common upper bound in the $K$-degrees. We study incompatibility and the lattice-theoretic structure of the $K$-degrees. We give a short proof of the Miller--Yu theorem that the two halves of a random real are incompatible, and a criterion for incompatibility along computable gauges. If $R\\oplus Y$ is random and $F$ is a computable set with counting function $f$, then the real $R_F$ obtained by setting the bits of $R$ in $F$ to $0$ is $K$-below every random real when $\\sum_n2^{-f(n)}<\\infty$, and incompatible with $Y$ otherwise; so the formula ``$x$ is incompatible with some degree'' does not define randomness. If both reals are overwritten along sets with at most $\u03b1\\log n$ elements below $n$, $\u03b1<1$, they remain incompatible: the deficiencies do not add. Every finite configuration of $\\leK$ and incompatibility allowed by two obvious axioms occurs, so the existential theory of the $K$-degrees with incompatibility is decidable. We describe the lower cones of sparse codes exactly, determine the order among sparse overwritings of a single random real that is low for $\u03a9$, and give an explicit common-source construction of least upper bounds and greatest lower bounds. We show that the $K$-degrees are not elementarily equivalent to the Turing degrees or to the vL-degrees, give sufficient conditions for the undecidability of their first-order theory, and collect open problems.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38259v1",
+    "categories": [
+      "math.OC",
+      "cs.DS"
+    ],
+    "authors": [
+      "Danny Segev"
+    ],
+    "title": "A Constant-Factor Approximation for Economic Lot Scheduling",
+    "abstract": "Economic lot scheduling is one of the most fundamental and extensively studied problems in production scheduling and inventory management. This setting asks how multiple commodities sharing a common machine should be produced to meet continuous demand while minimizing the long-run average cost of setups and inventory holding. Since the 1950s, it has motivated hundreds of studies on production frequencies, cyclic schedules, feasibility conditions, and various optimization methods. Despite this sustained attention, provably good approximation guarantees for the general problem formulation, measured against unrestricted dynamic policies, have remained elusive.\n  The main contribution of this paper resides in proposing the first constant-factor approximation for the economic lot scheduling problem. This performance guarantee holds in relation to the unrestricted dynamic optimum, without relying on any parametric assumptions beyond those ensuring feasibility. Our main technical innovation is a new convex relaxation that captures the inventory consequences of competition for machine time, combined with a priority-based scheduling rule whose analysis relates machine occupation to these inventory requirements. Concurrently, we overcome the potentially exponential size of non-trivial cyclic schedules, showing that the resulting policy admits a polynomial-size description that allows its individual production decisions to be efficiently recovered.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38478v1",
+    "categories": [
+      "math.OC",
+      "math.PR",
+      "stat.ML"
+    ],
+    "authors": [
+      "Alice Xuming Feng"
+    ],
+    "title": "Long-Time Error Bounds for the Sinkhorn Wasserstein Gradient Flow",
+    "abstract": "We study the long-time behavior of the Wasserstein gradient flow of the Sinkhorn divergence on $\\Pt$. In the absence of general convergence guarantees, we investigate how closely the flow approximates the target law at large times. For initial and target laws $q_0,p\\in\\Pc$ with $q_0\\ll\\mathcal L^d$, we establish the bounds $\\limsup_{T\\to\\infty}T^{-1}\\int_0^T W_2^2(q_t,p)\\,dt\\leq\\varepsilon d$ and $\\limsup_{t\\to\\infty}W_2^2(q_t,p)\\leq C\\varepsilon d$, where $\\varepsilon$ is the entropic regularization parameter and $C<5.013$ is a universal constant. In deriving these estimates, we establish a general inequality bounding the quadratic Wasserstein distance in terms of the Sinkhorn divergence for arbitrary probability measures in $\\Pt$.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38461v1",
+    "categories": [
+      "math.NA"
+    ],
+    "authors": [
+      "Carly Haggard",
+      "John Introne",
+      "Zoltan Lauko",
+      "Jessica Sapozhnikov"
+    ],
+    "title": "Efficient Path Continuation for PDE-Constrained Inverse Problems Under Multiple Perturbations of the Auxiliary Parameters",
+    "abstract": "In an inverse problem, we use a mathematical model and state data to reconstruct quantities in the model that are not directly observable. We consider physical systems governed by partial differential equations (PDEs) with unknown quantities to reconstruct and uncertain auxiliary parameters that remain fixed during inversion. To measure uncertainty in the solution of the inverse problem due to changes in the auxiliary parameters, we solve the inverse problem under multiple perturbations of those parameters. One approach is to use a standard optimization algorithm, such as Newton's method, to solve the inverse problem independently for each perturbation of the auxiliary parameters. However, this reoptimization strategy neglects previous computations and becomes expensive when there are many perturbations, due to the increasing number of required PDE solves. In this work, we develop an efficient method for solving inverse problems under multiple perturbations of the auxiliary parameters. We employ a pseudo-time continuation framework that uses sensitivity information to continuously track the solution across the auxiliary parameter space. This is combined with a minimum spanning tree (MST) over a set of perturbations. The performance of the proposed method is analyzed under different computational configurations and against similar methods. Numerical experiments indicate that the proposed method reduces the number of required PDE solves by a factor of three compared to a standard reoptimization approach.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38451v1",
+    "categories": [
+      "math.AP"
+    ],
+    "authors": [
+      "Haiyun Deng",
+      "Xuyong Jiang",
+      "Xiaoping Yang",
+      "Jun Zou"
+    ],
+    "title": "Strict hot spots of second Neumann eigenfunctions on simply connected Lipschitz domains in two-dimensional space forms",
+    "abstract": "We prove that every second Neumann eigenfunction has no interior critical points on any bounded simply connected Lipschitz domain $\u03a9$ in either $\\mathbb R^2$ or $\\mathbb H^2$. The same conclusion holds for such a domain $\u03a9\\subset\\mathbb S^2$ if its closure lies in an open hemisphere and $\u03bc_2(\u03a9)>2$. Consequently, in each case the maximum and minimum are attained only on the boundary, thereby verifying the hot spots conjecture for these three classes of domains. The main difficulty is that a Neumann eigenfunction on a Lipschitz domain need not belong to $H^2(\u03a9)$, so we represent its rotated gradient in disk coordinates as the sum of an $H^1$ part and an antiholomorphic part with finite weighted $L^2$ norm. The key estimate, a strict two-multiplier inequality on the unit disk, shows that an interior critical point would contradict the nonnegativity of the divergence-curl energy of the comparison fields.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38449v1",
+    "categories": [
+      "math.NA"
+    ],
+    "authors": [
+      "Minghui Li",
+      "Zixian Liu"
+    ],
+    "title": "Exact long-time symmetry preservation in phase-field simulations: isotypic spectral schemes that are equivariant in floating-point arithmetic",
+    "abstract": "Long-time spectral simulations of phase-field models often lose odd or reflection symmetries and collapse to wrong steady states -- even with high-order, energy-stable integrators. We prove that for grid-equivariant spectral discretizations this breakdown is not a discretization error, but is triggered by non-equivariant floating-point rounding in the FFT (and unaligned shifted sampling), leading to conditional breakdown on a logarithmic time scale governed by the transverse instability rate and machine precision whenever an unstable asymmetric mode is excited. Rather than applying artificial filters or zero-mode resets, we decompose the discrete field into orthogonal symmetry channels with an exact channel algebra. The same half-domain mechanism extends directly beyond periodic domains to homogeneous Neumann and Dirichlet boundary conditions (even without a constant zero mode) and serves as a modular drop-in backend underneath standard spectral integrators and scientific-computing workflows (including MATLAB ode15s, Python/SciPy, and standalone Chebfun/Shenfun-style drivers). Algebraically identical to standard Fourier, cosine, or sine schemes on the same collocation grid, it preserves every target subgroup symmetry exactly (zero transverse channels from zero-transverse initialization, with reduced or zero-skipping modes outperforming standard FFT in favourable multi-dimensional configurations), resolves genuine sub-roundoff asymmetries down to $10^{-60}$ in the polynomial channel algebra, and handles off-grid spatial shifts with double-precision time stepping via translation-invariant wavenumber parity and a one-time canonical-frame initialization. Benchmarks across thirteen integrators and 1D/2D/3D Allen-Cahn, Flory-Huggins, conservative Allen-Cahn, and Cahn-Hilliard models validate exact long-time symmetry preservation.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38445v1",
+    "categories": [
+      "math.NT"
+    ],
+    "authors": [
+      "Yoshiyasu Ozeki",
+      "Manabu Yoshida"
+    ],
+    "title": "Local decomposition of torsion on abelian varieties and its global applications",
+    "abstract": "In this paper, we establish a decomposition theorem for torsion of abelian varieties over Galois extensions of complete discretely valued fields of mixed characteristic. Under mild potential semistability and pro-nilpotent inertia assumptions, the torsion splits into a ramified $p$-primary part, an unramified $p$-primary part, and a tame prime-to-$p$ part. We call this result the local decomposition theorem. We describe the ramified part using Raynaud uniformization and, under further assumptions, determine its group structure and obtain bounds for its order.\n  We give two main global applications of our local decomposition theorem. First, for any $g$-dimensional abelian variety $A$ over $\\mathbb{Q}$, we prove that $A(\\mathbb{Q}_{\\infty,p})_{\\mathrm{tor}}=A(\\mathbb{Q})_{\\mathrm{tor}}$ whenever $p$ exceeds an explicit constant depending only on $g$, where $\\mathbb{Q}_{\\infty,p}$ denotes the cyclotomic $\\mathbb{Z}_p$-extension of $\\mathbb{Q}$. Second, we completely determine the group structure of $J_0(N)(\\mathbb{Q}^{\\mathrm{ab}})_{\\mathrm{tor}}$ for several prime levels $N$. We also obtain explicit bounds for torsion growth and finite-layer stabilization results over relative ray class field towers.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38422v1",
+    "categories": [
+      "math.NT"
+    ],
+    "authors": [
+      "Xinrui Chang",
+      "Yuhang Xiao"
+    ],
+    "title": "The $p$-primary Tate-Shafarevich groups of the rank-two CM elliptic curve $y^2=x^3+39x$ for primes $p<30000$",
+    "abstract": "Let $E$ be the elliptic curve $y^2=x^3+39x$, which has rank two and complex multiplication by $\\mathbb{Z}[i]$. For each of the $1632$ primes $p\\equiv 3\\pmod{4}$ with $7\\le p<30000$, the good supersingular primes in this range, we prove with computer assistance that $\\mathrm{Sha}(E/\\mathbb{Q})[p^\\infty]=0$. The proof combines the signed main conjecture of Pollack and Rubin with an exact computation showing that the coefficient of $T^2$ in the plus $p$-adic $L$-function is a $p$-adic unit. With the published theorem of Coates, Liang and Sujatha at the ordinary primes $p\\equiv1\\pmod{4}$ (supplemented at $p=17$ by a preprint of Banwait) and descent at $p=2,3,13$, this gives $\\mathrm{Sha}(E/\\mathbb{Q})[p^\\infty]=0$ for every prime $p<30000$. Only the supersingular part is new, and at the seven smallest supersingular primes the unit property can already be read off from Iwasawa invariants computed by Pollack and listed in the LMFDB. Numerically, this coefficient is congruent modulo $p$ to $-2d_p$ at all $1632$ primes, where $d_p$ comes from $p$-adic heights; this congruence is what the supersingular $p$-adic Birch-Swinnerton-Dyer conjecture predicts at the first $p$-adic digit. Pre-registered tests on two further curves, with predicted constants $8$ and $9/2$, are consistent with that prediction. We prove neither the finiteness of $\\mathrm{Sha}(E/\\mathbb{Q})$ nor the rank-two Birch-Swinnerton-Dyer formula.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38208v1",
+    "categories": [
+      "math.FA"
+    ],
+    "authors": [
+      "Matthew Colbrook",
+      "Robert Moldenhauer",
+      "Friedrich M. Philipp",
+      "Manuel Schaller",
+      "Karl Worthmann"
+    ],
+    "title": "Koopman operators on function spaces: invariance, compactness, and self-adjointness",
+    "abstract": "Koopman operator theory studies nonlinear dynamical systems through the linear evolution of observable functions in a typically infinite-dimensional function space. This linear formulation makes tools from operator and semigroup theory available, including spectral analysis, functional calculus, resolvent and perturbation methods, and Galerkin-type approximation with convergence guarantees. However, the spectral properties of the resulting Koopman operator depend strongly on the chosen space of observables. In this paper, we investigate key properties of the Koopman operator for both deterministic and stochastic dynamics: boundedness, compactness, and self-adjointness. We give characterizations for Koopman operators acting on bounded continuous function spaces, on $L^p$ spaces with $1\\le p\\le\\infty$, and on reproducing kernel Hilbert spaces (RKHSs), and link them to properties of the transition kernel and the dynamics. While the resulting conditions for boundedness are broadly applicable, those characterizing compactness and self-adjointness turn out to be rather restrictive in the deterministic case, as illustrated by the example of the Gaussian RKHS. For stochastic dynamics, smoothing can yield compactness, while reversibility yields self-adjointness. Langevin semigroups illustrate how both properties can occur beyond the restrictive deterministic setting.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38216v1",
+    "categories": [
+      "math.OC"
+    ],
+    "authors": [
+      "Fatih Demirci",
+      "Lorenzo Sabug",
+      "Urban Fasel",
+      "Eric C. Kerrigan"
+    ],
+    "title": "Quadratic Envelope Search for Evaluation-Efficient Derivative-Free Optimization",
+    "abstract": "We introduce Quadratic Upper-Lower Envelope Search (QULES), a derivative-free method for unconstrained nonconvex optimization. A nonconvex subproblem seeks to reduce the curvature gap between quadratic envelopes that bound sampled objective values and share a center in a trust region around the incumbent. QULES evaluates the objective at this center, where the upper envelope attains its minimum, and compares the actual decrease with the envelope's prediction. To represent curvature away from the coordinate axes, we introduce QULES-R, a variant that adapts the envelopes' orthogonal frame using previously evaluated points without needing additional objective evaluations. We prove that the gradient norm tends to zero along the full sequence for continuously differentiable objectives with a compact initial lower level set and uniformly bounded upper-envelope curvature on radius reductions. With the same curvature bound, Lipschitz gradients on sample segments and objective values bounded below along the iterates, we bound the objective evaluations needed to reach a gradient norm of at most $\\varepsilon$. Including initialization and geometry repair, the bounds are $\\mathcal{O}(n^2\\varepsilon^{-2})$ for QULES with $\\mathcal{O}(n)$ retained samples and $\\mathcal{O}(n^3\\varepsilon^{-2})$ for QULES-R with $\\mathcal{O}(n^2)$ retained samples, when the remaining constants are independent of $n$. Within $50(n+1)$ evaluations per problem at a relative objective-gap tolerance of $10^{-7}$, QULES-R reached 25/25 targets on rotated ill-conditioned problems and 30/35 on the Mor\u00e9-Garbow-Hillstrom suite, compared with 13/25 and 26/35, respectively, for Powell's quadratic-interpolation method NEWUOA.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38234v1",
+    "categories": [
+      "math.NT",
+      "cs.LO"
+    ],
+    "authors": [
+      "Domenico Cantone",
+      "Eugenio G. Omodeo"
+    ],
+    "title": "On the proof of the Diophantine singlefold-ness conjecture: Canonical Height Quotients and Exact Witness Transfer",
+    "abstract": "We give a modular simplification of the proof of the singlefold representation theorem established in OpenAI's September 2026 preprint. The elliptic-height method, applied to the torsion-free Mordell curve $y^2=x^3-74$, yields explicit arithmetic parameters without height amplification. A classical Pell quotient and Matiyasevich's one-exponential normal form replace the encoding of computation histories. We then develop two relative constructions, independent of the general singlefold theorem. First, for finitely generated Abelian groups of positive rank with singlefold coded operations and a height whose logarithm differs from a positive definite quadratic form by a bounded amount, we construct canonical cyclic quotients by finite comparisons. In particular, the height-window method applies to elliptic curves of arbitrary positive rank. Second, under suitable growth bounds we obtain a power specification whose complete witness fibre is in bijection with the admissible tuples of a supplied growth system. One shared cutoff suffices for a finite conjunction of power equations, preserving the bound on the multiplicity of the supplied fibre even for nonfunctional families and allowing sparse domains under additional hypotheses. These constructions address the two objectives proposed in our earlier work with Cuzziol (2024).",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38052v1",
+    "categories": [
+      "math.GM"
+    ],
+    "authors": [
+      "Sibo Peng",
+      "Chen Deng",
+      "Yuntao Zou"
+    ],
+    "title": "Weakly reversible mass-action systems have no nontrivial absolute concentration robustness",
+    "abstract": "A mass-action system has absolute concentration robustness (ACR) in a species if that species takes the same value at every positive steady state. The robustness is trivial when the species appears in no conservation law, and nontrivial otherwise. All known networks with nontrivial ACR, including those produced by the criterion of Shinar and Feinberg, fail to be weakly reversible. We prove that this is necessary. If a weakly reversible network with fixed positive rate constants has a species $X_i$ that appears in some conservation law, then the value of $x_i$ over the positive steady states has infimum $0$ and supremum $+\\infty$. In particular, weakly reversible mass-action systems admit only trivial ACR. The proof combines two ingredients. The first is an a priori bound: within a fixed stoichiometric compatibility class, the positive steady states stay in a compact box, uniformly over all independent rescalings of the rate constants of the individual linkage classes. The second is the classical correspondence between such rescalings and translations of the steady-state set along the orthogonal complement of the stoichiometric subspace. The only external result used is the existence theorem of Boros for weakly reversible systems. The main results have been formally verified in Lean 4, taking the existence theorem of Boros as an explicit hypothesis.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38414v1",
+    "categories": [
+      "math.RT"
+    ],
+    "authors": [
+      "Myeongin Seo"
+    ],
+    "title": "Centralizers associated with minimal nilpotent elements in the exceptional Lie superalgebras $F(4)$ and $G(3)$",
+    "abstract": "The even part of each of the exceptional Lie superalgebras $F(4)$ and $G(3)$ has two simple summands. For each summand, we consider the $\\mathfrak{sl}_2$-triples associated with its minimal nonzero nilpotent orbit and study their extensions to $\\mathfrak{osp}(1\\vert 2)$-subalgebras of the full Lie superalgebra. We give constructive proofs that these extensions exist and that those arising from the same summand form a single conjugacy class under inner automorphisms. Thus each Lie superalgebra has exactly two such classes, one for each simple summand. For a representative of each class, we compute the centralizers of the $\\mathfrak{osp}(1\\vert 2)$-subalgebra and its even $\\mathfrak{sl}_2$-subalgebra explicitly. We determine the isomorphism type of the former centralizer as a Lie superalgebra, construct a complementary submodule inside the latter, and determine its module isomorphism type.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38413v1",
+    "categories": [
+      "math-ph",
+      "nlin.SI"
+    ],
+    "authors": [
+      "Engui Fan",
+      "Yuan Li",
+      "Yiling Yang"
+    ],
+    "title": "Long-time asymptotic behavior of the defocusing mKdV equation with a finite-genus algebro-geometric background",
+    "abstract": "In this paper, we investigate long-time asymptotics of the defocusing modified Korteweg--de Vries equation with a finite-genus algebro-geometric background by utilizing the nonlinear steepest descent analysis. With the critical lines, we divide the $(x,t)$-half plane into four types of asymptotic regions $\\mathcal{T}_{\\mathrm{I}}$--$\\mathcal{T}_{\\mathrm{IV}}$ for both even and odd genus, as well as an additional central transition region $\\mathcal{T}_{\\mathrm{0}}$ for odd genus. Among them, the regions $\\mathcal{T}_{\\mathrm{III}}$ and $\\mathcal{T}_{\\mathrm{IV}}$ are the Zakharov-Manakov region and the fast decaying region, respectively. While in two transition regions $\\mathcal{T}_{\\mathrm{I}}$ and $\\mathcal{T}_{\\mathrm{II}}$ where the two symmetric saddle points approach their respective branch points, the long-time asymptotics can be expressed in terms of the solution of a Painlev\u00e9 XXXIV model. In the transition $\\mathcal{T}_{\\mathrm{0}}$ where the two real saddle points coalesce at the originfor odd genus, the long-time asymptotics can be described by the Painlev\u00e9 II transcendent.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38398v1",
+    "categories": [
+      "math.CO",
+      "math.NT"
+    ],
+    "authors": [
+      "Tanupat Trakulthongchai"
+    ],
+    "title": "Arithmetic structure of Lonely Runner spectra",
+    "abstract": "For a fixed integer $n\\geq1$, let $D(T)$ be the $L^\\infty$-distance from a subtorus $T\\subseteq(\\mathbb{R}/\\mathbb{Z})^n$ to $(1/2,\\ldots,1/2)$. For a subtorus $U\\subseteq(\\mathbb{R}/\\mathbb{Z})^n$ and an integer $1\\leq k\\leq n$, its $k$th-order relative Lonely Runner spectrum $\\mathcal{S}_k(U)$ is defined as the set of $D(T)$ as $T$ ranges over all $k$-dimensional proper subtori of $U$. We show that when $\\dim U=k+1$, the spectrum $\\mathcal{S}_k(U)-D(U)$ is the union of the reciprocals of finitely many arithmetic progressions up to finite symmetric difference, extending a result of Jain and Kravitz for $k=1$. In fact, we prove a more general statement concerning the approximation of the minima of rational piecewise-affine functions.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38114v1",
+    "categories": [
+      "math.CO",
+      "cs.IT"
+    ],
+    "authors": [
+      "Vadim Genkin"
+    ],
+    "title": "Two conjectures of Liu on self-orthogonal MDS codes",
+    "abstract": "Shu Liu recently studied for which parameters $q$-ary self-orthogonal MDS codes exist, and made two conjectures. Conjecture 1 states that there is no $[q+2,3]$ self-orthogonal MDS code for even $q\\ge4$. Assuming the Main MDS Conjecture, this is the only case left open in his classification for even $q$, and he proved it for $q=4$. We show that Conjecture 1 also holds for $q=8$ and fails for every even $q\\ge16$. For $q=2^m$ with $m=5$ or $m\\ge7$ the counterexamples form an explicit family: if $2\\le i\\le m-2$, $\\gcd(i,m)=1$ and $c\\in\\mathbb{F}_q$ has absolute trace 1, then the matrix with columns $(c+t^{-1}+t^{-2^i})(1,t,t^{2^i})^T$ for $t\\in\\mathbb{F}_q$ (where $0^{-1}=0$), $(0,1,0)^T$ and $(0,0,1)^T$ generates a self-orthogonal $[q+2,3,q]$ MDS code. For $q=16$ and $q=64$ we give explicit codes. Conjecture 2 states that there is no $[q+1,(q-1)/2]$ self-orthogonal MDS code for odd $q$; Liu proved it for $q=3$ and $q=5$. We prove it for every prime $q$ and for $q=9$. By theorems of Ball and of Segre, every such MDS code is then, up to the order of the coordinates, a doubly extended generalized Reed-Solomon code, and we show that no such Reed-Solomon code is self-orthogonal, for any odd $q$. So for the remaining odd $q$, Conjecture 2 would follow from the conjecture that all arcs of size $q+1$ in these dimensions are normal rational curves.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38086v1",
+    "categories": [
+      "math.GM"
+    ],
+    "authors": [
+      "Behnam Afshar",
+      "Reza Ameri"
+    ],
+    "title": "Even Commutativity on Hypergroups",
+    "abstract": "What happens when the commutativity property of a hypergroup is restricted to even permutations? In this paper, we seek to answer this question. To this end, we first introduce the notions of even-commutative groups and even-commutative hypergroups. We then define and investigate a relation $\\partial$ on groups and a relation $\\boldsymbol\\partial$ on hypergroups. Furthermore, we examine the relationship between these two relations and identify the conditions under which $\\boldsymbol\\partial$ behaves functorially. Finally, we establish and study several categorical results.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38059v1",
+    "categories": [
+      "math.GM"
+    ],
+    "authors": [
+      "Terence R. Smith"
+    ],
+    "title": "Catalan-Averaged Products in the Octonions: Quaternionic Rigidity, Exact Bilinear Recurrence, and Non-Associative Exponential Decay",
+    "abstract": "In the real octonions, every individual binary parenthesization of N unit elements has unit norm, yet their uniform Catalan average A_N over all C_{N-1} parenthesizations undergoes norm contraction driven purely by non-associativity. We develop an exact O(N^3) bilinear dynamic-programming recurrence for A_N, enabling exact evaluation up to N = 80 (over 2.8 x 10^44 trees per realization). Using this framework, we prove a Universal Quaternionic Rigidity Theorem: for all N >= 1 and nonzero octonions, ||A_N|| equals the product of the factor norms if and only if all factors lie in a single associative quaternionic subalgebra. For Fano basis words, we prove that non-quaternionic level sets are quantized in multiples of 168 = |GL(3, F_2)|, that exact cancellation A_N = 0 is impossible when N is a power of two, and report exhaustive enumerations through N = 6. Finally, via exact N = 3 associator moments and analytic-combinatorial singularity analysis, we prove almost-sure exponential norm decay for every non-quaternionic i.i.d. measure on S^7 and present numerical estimates of the quenched decay rates alongside three open problems.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38017v1",
+    "categories": [
+      "math.AG"
+    ],
+    "authors": [
+      "Gustavo Serrano Herrera"
+    ],
+    "title": "A cubic form on a cubic threefold-hyperplane pair",
+    "abstract": "In this paper, we construct a non-degenerate cubic form for a specific class of pairs (X,Y), where X is a smooth cubic threefold and Y is a hyperplane section. By establishing explicit isomorphisms between twisted logarithmic cohomology groups and the graded pieces of an Artinian-Gorenstein algebra, the logarithmic Jacobian ring, we study abstract cohomological data with concrete computational algebraic methods, extending the classical Yukawa-Griffiths constructions to this setting.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.37978v1",
+    "categories": [
+      "math.GM"
+    ],
+    "authors": [
+      "Debjani Rakshit",
+      "Bikram Sutradhar",
+      "Nilay Mondal"
+    ],
+    "title": "Statistical Fixed-Point Approximation and Cluster Dynamics in Fuzzy Partial Metric Spaces",
+    "abstract": "In this work, we develop a statistical fixed-point approximation and stability theory for fuzzy partial metric spaces $(L(\\mathbb{R}),D_p)$. The main contribution is a unified analysis of approximate Picard iterations in the presence of statistically vanishing and sparsely occurring perturbations. For contractive self-mappings, we derive an a priori error estimate for approximate Picard iterates and use it to prove statistical $D_p$-convergence to the unique fixed point whenever the iteration errors converge statistically to zero. As a consequence, we establish a density-zero perturbation principle showing that uniformly bounded errors occurring on an index set of natural density zero do not change the statistical fixed-point behavior, even though ordinary convergence may fail. We also establish statistical $D_p$-asymptotic regularity and cluster-point characterizations, and under suitable statistical continuity assumptions show that statistical cluster points of Picard orbits are fixed points. A square-index perturbation example demonstrates explicitly that infinitely many nonvanishing deviations can coexist with statistical convergence. Thus, the results provide a unified framework for fixed-point approximation and stability under sparse perturbations in fuzzy partial metric spaces.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38369v1",
+    "categories": [
+      "math.NA"
+    ],
+    "authors": [
+      "Sreeram Shankar",
+      "Jesse Chan"
+    ],
+    "title": "Higher-order stabilized Runge-Kutta methods suitable for solution limiting",
+    "abstract": "Existing higher-order stabilized methods, such as ROCK and DUMKA, have high internal amplification and do not possess monotone-in-time stages, which makes them unusable for solution limiting. We introduce Chain Runge-Kutta Gegenbauer (CRKG) methods as a family of stabilized Runge-Kutta schemes suitable for solution limiting. CRKG schemes run several orthogonal polynomial recurrences in a step to satisfy higher-order conditions. The resulting methods achieve orders 3 and 4 on nonlinear problems, while retaining physical, monotone-in-time stages and low internal amplification for solution limiting. The methods are demonstrated on viscous compressible flow problems, where explicit methods are restricted by the parabolic step-size limit and existing higher-order stabilized methods are destabilized by stagewise solution limiting.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38364v1",
+    "categories": [
+      "math.OC",
+      "math.CO"
+    ],
+    "authors": [
+      "Nathan Sudermann-Merx",
+      "Tej Stead"
+    ],
+    "title": "A record-winning optimization algorithm for the Heilbronn triangle problem with AI assistance",
+    "abstract": "The Heilbronn triangle problem asks for $n$ points in a convex region that maximize the smallest area of a triangle formed by three of them. We describe a heuristic optimization pipeline for the three variants of the public record tables (unit square, triangle, and the convex variant, in which the region is the convex hull of the points). Its ingredients are a one-point relocation by linear programming, a min-norm ascent direction from nonsmooth analysis, stress-weighted ruin and recreate, symmetric starts, moves between neighbouring $n$ and between the three variants, a GPU stage that screens tens of thousands of such starts per minute, and a final polish consisting of trust-region sequential linear programming with a lossless reduction of the constraint set, a high-precision solution of the system of smallest triangles, and verification in rational arithmetic. As of 28 November 2026 the pipeline holds the records in 218 of the 294 cells with $n \\le 100$, including 181 of the 192 cells with $37 \\le n \\le 100$. The pipeline was developed, implemented and operated almost entirely by an AI coding assistant; we release a compact version of the code.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38359v1",
+    "categories": [
+      "math.ST"
+    ],
+    "authors": [
+      "Karine Bertin",
+      "Nicolas Klutchnikoff"
+    ],
+    "title": "A minimax theory for pointwise density estimation on geometrically complex domains",
+    "abstract": "We study pointwise density estimation on a known domain whose boundary may have geometric singularities. Our main contribution is a variance bound for local polynomial estimators expressed through a local Christoffel function. This quantity separates the effect of local volume from the stability of polynomial evaluation at the estimation point. It can yield substantially sharper bounds than spectral estimates based on the smallest eigenvalue of the local Gram matrix. We combine this variance control with bounds on weighted absolute moments of the equivalent kernel to control the bias. Under polynomial local volume growth and a pointwise Bernstein--Markov condition, we establish minimax rates for every positive smoothness level over isotropic H\u00f6lder-type classes. A uniform Bernstein--Markov condition yields adaptation to unknown smoothness up to a logarithmic factor. A purely geometric anisotropic tangent cone condition, readily verifiable in concrete examples, implies these assumptions and covers polynomial sectors. Beyond this setting, an exponential cusp has logarithmic minimax rates, while a connected ladder exhibits oscillations for smoothness up to order two, with exact lower and upper envelopes. On these domains, anisotropic bandwidths attain the minimax rates over isotropic classes. On the cusp, deterministic scalar bandwidths with bounded polynomial degrees are suboptimal for smoothness greater than one. These examples show how support geometry affects both the attainable rates and the choice of bandwidth.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38320v1",
+    "categories": [
+      "cs.IT"
+    ],
+    "authors": [
+      "Chao Tian"
+    ],
+    "title": "Square-Wrapped Lattice Quantization for Rate-Distortion-Perception under Limited Common Randomness",
+    "abstract": "We study rate-distortion-perception coding of two independent unit-circle source samples using exact square-wrapped lattice quantizers in the latent angular space, while the distortion is measured in the original feature space. The construction uses a fine wrapped lattice for the perception distribution matching and a compatible similar coarse sublattice for conditional quantization. We derive explicit expressions for the communication and common-randomness rates, the distortion anchor, and an explicit coupling-based perception certificate. Three features distinguish the lattice-sublattice construction from scalar quantization. First, rotation of the coarse sublattice preserves Euclidean geometry in the angular latent space but can change distortion in the original feature space where the distortion is measured. Second, the exact Wasserstein perception anchor leads to a multidimensional semi-discrete optimal-transport problem, motivating an explicit coupling-based certificate. Third, space-filling gain enters the distortion anchor and this explicit perception certificate differently. At high rates, the distortion-anchor improvement approaches the classical hexagonal factor $\u03ba=5/(3\\sqrt{3})$, whereas the improvement in the explicit perception certificate varies between $\u03ba$ and $\u03ba^2$, depending on the relative scaling of communication and common-randomness rates.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38302v1",
+    "categories": [
+      "math.SP"
+    ],
+    "authors": [
+      "Alain Didier Noutchegueme"
+    ],
+    "title": "Maximal Steklov metrics on higher-dimensional cylinders and the critical n-catenoid",
+    "abstract": "In this article, we study the maximization of the normalized first nonzero Steklov eigenvalue over rotationally symmetric metrics and boundary weights on the $n$-dimensional cylinder, a problem that reduces to a one-dimensional analysis. We identify the stable regime for the conformal length of the cylinder, providing the criterion that guarantees the existence of maximal metrics within a given conformal class. Moreover, by optimizing globally over the moduli space of cylinders, we prove that there exists a unique global maximizer (up to scaling and diffeomorphism), which is realized by the metric induced on the critical $n$-catenoid, the higher-dimensional analogue of the critical catenoid of Fraser and Schoen.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38277v1",
+    "categories": [
+      "math.DG"
+    ],
+    "authors": [
+      "Hiuri Reis",
+      "Adriana Cintra",
+      "Guilherme Sabo"
+    ],
+    "title": "Solitons of the mean curvature flow in Berger spheres: Hopf tubes and rotationally invariant surfaces",
+    "abstract": "We classify the solitons of the mean curvature flow in the Berger spheres S^3_tau = E(4,tau): surfaces evolving by ambient isometries, H = g_tau(X,N) for a Killing field X. For the two natural classes of invariant surfaces, Hopf tubes and surfaces invariant under (z,w) -> (z, e^{it} w), we reduce the soliton equation to autonomous planar ODE systems for rotating curves with density, and show that a weighted momentum-type quantity is strictly monotone along every nontrivial profile. Together with a first-variation flux argument and existence-uniqueness for the reduced ODEs, this gives, in each class: (0) the nontrivial complete solitons form an explicit one-parameter family, up to ambient isometry, indexed by the unique degenerate point of the profile; (i) the only compact solitons are minimal and trivial, the Clifford torus being the unique non-totally geodesic invariant one; (ii) every noncompact complete soliton is an immersed spiral converging exponentially, at both ends, to the Clifford torus; (iii) there is exactly one exceptional soliton up to isometry: a yin-yang Hopf tube through a Hopf fiber, and, in the rotational class, an axis-crossing disk and a fiber-crossing cylinder; (iv) the ends wind around the Clifford torus if and only if the rotation speed is below an explicit threshold (alpha_* = 8 for Hopf tubes, independent of tau; a_* = 4 sqrt(1+tau^2)/tau for rotational solitons). The Hopf-tube analysis is tau-independent and lifts the spherical curve-shortening solitons of dos Reis-Tenenblat to every Berger sphere; numerical phase portraits and stereographic plots are provided.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38270v1",
+    "categories": [
+      "math.AP",
+      "cond-mat.mtrl-sci",
+      "math-ph",
+      "math.CV"
+    ],
+    "authors": [
+      "Elena Luca",
+      "Jonathan Marshall",
+      "Andreas Chatziafratis"
+    ],
+    "title": "Thermal contact resistance in two-phase media with arbitrarily shaped adiabatic fractures",
+    "abstract": "This paper investigates thermal contact resistance in two-dimensional, periodic, two-phase media containing adiabatic fractures of arbitrary geometry. While traditional analytical models are often restricted to simplified contact shapes, such as flat or circular arcs, the current work employs the Unified Transform Method (Fokas, PRSA, 453, 1997) to develop a generalized framework for calculating temperature fields and effective resistance across a broad class of geometries. The proposed method provides quasi-analytical solutions for the corresponding temperature fields and is validated against existing exact and approximate solutions for specific geometries. Its utility is further illustrated through several configurations featuring general fracture shapes. Our results provide a robust tool for predicting thermal performance in composite materials where interfacial roughness deviates from idealized geometries.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38194v1",
+    "categories": [
+      "math.OC",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "authors": [
+      "Yicheng Huang",
+      "Wenzhi Gao",
+      "Dongdong Ge",
+      "Madeleine Udell",
+      "Yinyu Ye"
+    ],
+    "title": "How Much Can Large Language Models Help Solve MIPs?",
+    "abstract": "Large language models (LLMs) have recently made dramatic progress on problems in theoretical mathematics, including many that were previously open. Can they also help solve open instances of mixed-integer programming (MIP)? Solving a difficult MIP typically requires a combination of mathematical reasoning, numerical computation, and optimization software. Although LLMs have been studied for a range of operations research tasks, relatively little work has directly evaluated their ability to solve MIP instances. In this technical report, we introduce LLM4MIP, a systematic benchmark for existing LLMs on 217 open instances from MIPLIB 2017. Our results show that LLMs can accelerate the solution process by identifying and exploiting instance-specific structure. They use this structure to design heuristics, derive cutting planes, and even sometimes construct mathematical proofs. These results suggest that LLMs have the potential to significantly lower the barrier to developing customized solution methods for difficult MIPs.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38327v1",
+    "categories": [
+      "math.DG",
+      "math-ph"
+    ],
+    "authors": [
+      "Sara Azzali",
+      "Youness Bouta\u00efb",
+      "Alessandra Frabetti",
+      "Sylvie Paycha"
+    ],
+    "title": "Direct connections on jet groupoids",
+    "abstract": "Direct connections on Lie groupoids are smooth local right inverses of the anchor map which preserve the units. They were introduced by N. Teleman and J. Kubarski as generalised parallel transports on a frame groupoid. A direct connection on a Lie groupoid (over a connected base manifold) forces it to be a gauge groupoid and induces an infinitesimal connection on its Lie algebroid. We show that the curvature of a direct connection, which measures the multiplicative defect, contain symmetric data that are not detected by the curvature of its infinitesimal connection. Then we study jet prolongation of direct connections, by introducing the notion of jet primitive bisection. We exhibit three natural examples for the pair groupoid, built from Jacobi fields of geodesic variations, one of which recovers the exponential jet connection of I. Kol\u00e1\u0159 and W. M. Mikulski. Finally, we use direct connections to define a covariant Taylor expansion of sections of a vector bundle and a higher-order direct connection on the frame groupoid of its jet bundle which is not a jet prolongation, and show that this pair gives a local model for jet regularity structures, as defined by M. Hairer and collaborators.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38019v1",
+    "categories": [
+      "math.QA",
+      "math.AG",
+      "math.GR"
+    ],
+    "authors": [
+      "Jiefeng Liu",
+      "Jiayao Ma",
+      "Luc Ta"
+    ],
+    "title": "Affine post-group schemes and post-Lie algebras",
+    "abstract": "We develop a post-group analogue of the classical theory of affine group schemes, namely post-group objects in the category of affine schemes, which we call affine post-group schemes. Their coordinate rings form co-post-Hopf algebras, which admit a second Hopf algebra structure induced by the sub-adjacent affine group. Furthermore, we give functorial constructions of the post-Lie algebra of an affine post-group scheme and of the Rota--Baxter Lie algebra (of arbitrary weight) of an affine Rota--Baxter group scheme. Our constructions recover the analogous functors for algebraic post-Lie groups and Rota--Baxter Lie groups.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38104v1",
+    "categories": [
+      "math.AG"
+    ],
+    "authors": [
+      "Chunhui Liu"
+    ],
+    "title": "Corrigendum to \"Explicit uniform estimation of rational points II. Hypersurface coverings\"",
+    "abstract": "We correct an error in H.Chen's treatment of non-reduced special fibers in his proof of a uniform bound for rational points of bounded height on integral plane curves over number fields. The correction completes the argument within its original Arakelov-geometric framework, using a multiplicity estimate together with slope inequalities. We obtain a corrected covering by auxiliary curves and recover the claimed counting bound. The constants are explicit and uniform over number fields of fixed degree.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38081v1",
+    "categories": [
+      "math.SG"
+    ],
+    "authors": [
+      "Yvon Fredrich"
+    ],
+    "title": "Lagrangian Intersections in Liouville Manifolds via Generating Functions",
+    "abstract": "Let $(W, \u03bb)$ be a polarized Liouville manifold and consider a Legendrian isotopy $(L_t)_{t\\in[0,1]} \\subset \\mathcal{C} W$ in the contactisation of $W$. We seek to bound from below the number of Reeb chords between $L_0$ and $L_1$ by the sum of the Betti numbers of $L_0$ or, under additional hypotheses on the fundamental groups of $W$ and $L_0$, by the stable Morse number of $L_0$. This is done by embedding $W$ into a cotangent bundle $T^*M$ and associating to the isotopy $(L_t)_{t\\in [0, 1]}$ a Legendrian isotopy $(\\widehat L_t)\\_{t\\in[0, 1]}$ in $J^1W$. By describing $\\widehat L_t$ by a generating function and analyzing its sublevel homology we obtain the desired lower bounds.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.37995v1",
+    "categories": [
+      "math.RT"
+    ],
+    "authors": [
+      "James Jensen"
+    ],
+    "title": "McKay quivers of Hopf algebras",
+    "abstract": "We present results concerning the connectivity of McKay quivers of finite-dimensional Hopf algebras with no assumption of semisimplicity. Applying these results to group algebras, we give the number of connected components in the McKay quiver of a group over a field of prime characteristic.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.37988v1",
+    "categories": [
+      "math.AG",
+      "math.AT"
+    ],
+    "authors": [
+      "Hailin Wen"
+    ],
+    "title": "The rational Picard group of simple Hurwitz spaces",
+    "abstract": "We prove that every line bundle on the moduli stack of connected, simply branched covers of a rational curve is torsion, for every degree $d\\ge2$ and source genus $g\\ge0$. The target is unparameterized and the branch values are unordered. Our proof combines homological stabilization with the geometry of linear series. For $d\\ge6$, we obtain a uniform range $g\\ge9$ by studying complete frames of disk covers. The intersection form on the compactified frame surface controls the Leray differentials of an orbit configuration space; insertion and collision of branch points then give bounds on the first two stabilization kernels. Together with the results of Deopurkar--Patel and Mullane, this leaves three pairs $(d,g)$. Universal pencils settle $(6,7)$ and $(7,8)$, while a family of pencils on a K3 surface settles $(6,8)$. In the geometric argument we keep track of line bundles through their generic restrictions, so that the conclusion concerns the full Picard group, including its algebraically trivial part.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38366v1",
+    "categories": [
+      "math.GT"
+    ],
+    "authors": [
+      "Xiaoming Du",
+      "Xuezhi Zhao"
+    ],
+    "title": "Immersed surfaces of minimal genus representing mod 2 homology classes of non-hyperbolic geometric closed 3-manifolds",
+    "abstract": "Let $M$ be a closed orientable non-hyperbolic geometric 3-manifold. Some elements of $H_2(M;\\mathbb{Z}_2)$ (here $\\mathbb{Z}_2$ denotes $\\mathbb{Z}/2\\mathbb{Z}$) can only be represented by non-orientable closed surfaces, and an immersed representing surface can be much simpler than an embedded one. In this paper, for every element of $H_2(M;\\mathbb{Z}_2)$, we determine the minimal complexity of an immersed representing surface and construct such a surface. As a by-product, we obtain an example in which this simplest representing surface is connected but not $\u03c0_1$-injective.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38341v1",
+    "categories": [
+      "math.FA",
+      "math.OC"
+    ],
+    "authors": [
+      "Bernhard H. Haak",
+      "Felix L. Schwenninger"
+    ],
+    "title": "The Hautus test for bounded analytic semigroups",
+    "abstract": "We prove that for bounded analytic semigroups on Hilbert spaces, the Hautus condition is sufficient for exact observability of an admissible observation operator, provided that the generator satisfies lower square function estimates. This complements a result of Le Merdy on the Weiss conjecture, where upper square function estimates play a corresponding role. In general Banach spaces, we consider admissibility and exact observability in terms of norms of $\u03b3$-radonifying operators and establish necessity and sufficiency of a randomised Hautus condition under suitable assumptions. For $L^p$-spaces, these results admit a formulation entirely in terms of Littlewood--Paley type inequalities. As applications, we give an alternative proof of the characterisation of Riesz sequences of sectorial exponentials.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38319v1",
+    "categories": [
+      "math.CA"
+    ],
+    "authors": [
+      "Xing-Yu Li"
+    ],
+    "title": "Torus actions and duality for exponential polynomial solutions of linear differential equations",
+    "abstract": "For $f''+Af'+Bf=0$ with exponential polynomial coefficients, we prove that any two exponents of a nonzero exponential polynomial solution differ by a polynomial of degree at most one. A limit of the torus action isolates the terms on an edge of the Newton polytope, where a ramification argument yields the bound. Building on earlier work of Heittokangas, Ishizaki, Tohge and Wen, we use this bound to show that, in their setting, the common growth order of $f$ and $A$ is one and $B$ is a polynomial, answering one of their questions. We also give a criterion for the least order of a monic linear differential equation that has exponential polynomial coefficients and admits a given nonzero exponential polynomial as a solution. For each $n\\ge3$, we construct equations of order $n$ in which a solution and the unique dominant coefficient are dual and have arbitrarily large common growth order, answering another question posed by the same authors.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38315v1",
+    "categories": [
+      "math.DG"
+    ],
+    "authors": [
+      "Yalu Feng"
+    ],
+    "title": "A normal form for Randers metrics of scalar flag curvature",
+    "abstract": "In this paper, we prove that a smooth, strongly convex Randers metric in dimension $n \\ge 3$ has scalar flag curvature if and only if it is locally the sum of an exact $1$-form and a Randers metric of scalar flag curvature with isotropic $S$-curvature, and we derive an explicit coordinate normal form for all such metrics. The proof proceeds by identifying the quotient Jacobi endomorphism of the magnetic spray with the null-screen curvature endomorphism of the canonical stationary Lorentzian lift, which shows that scalar flag curvature is equivalent to local conformal flatness of the lift and reduces the problem to timelike conformal Killing fields in Minkowski space. We also compute the Zermelo navigation data and characterize local isometries in terms of conformal transformations of Minkowski space.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38279v1",
+    "categories": [
+      "math.DG",
+      "math-ph",
+      "math.AP"
+    ],
+    "authors": [
+      "J\u00fcrgen Jost",
+      "Jingyong Zhu"
+    ],
+    "title": "A complete existence criterion for coupled Dirac-harmonic maps from tori to surfaces",
+    "abstract": "For a closed Riemannian spin torus $(M,g)$ and a closed oriented Riemannian surface $(N,h)$, we prove that a homotopy class $\\mathfrak f$ contains coupled Dirac-harmonic maps if and only if $K_h\\not\\equiv0$ and $\u00b0(\\mathfrak f)\u03c7(N)=0$. The metrics and source spin structure are arbitrary, and each such class contains sequences of solutions with unbounded map energies. For targets of genus at least two, both conditions are automatic, so every homotopy class occurs. Our main theorem treats all non-null-homotopic classes into nonflat targets of positive genus, including nonzero-degree classes between tori, and yields nowhere-zero spinors and maps of rank two on a nonempty open set. Together with the known existence result for null-homotopic classes and the genus--degree obstruction, this gives the criterion above. The proof relies on an explicit description of the twisted Dirac kernel and constrained energy minimization, identifying the curvature force with the term arising from the Lagrange multipliers. To exclude harmonic minimizers, we derive restrictions on their connection periods. We also prove that every harmonic map of nonzero degree between Riemannian tori is an unbranched covering, without any curvature sign assumption.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38230v1",
+    "categories": [
+      "math.CO"
+    ],
+    "authors": [
+      "Mingchang Liu"
+    ],
+    "title": "Genus monotonicity for numerical semigroups",
+    "abstract": "Let $n_g$ denote the number of numerical semigroups of genus $g$. We prove that $n_{g+1}\\ge n_g$ for every integer $g\\ge0$, establishing the weak monotonicity form of the Bras-Amor\u00f3s conjecture. The result applies to all numerical semigroups, without restrictions on multiplicity or conductor. The computer-assisted proof begins with a partial injection from genus $g$ to genus $g+1$. Its exceptional sources are leaves whose largest Kunz coordinate is four or five, and an explicit family of unused targets contains at least as many elements as this exceptional family. We establish this comparison by combining generating-function estimates for these semigroup populations with coefficient bounds obtained from relaxed Kunz-coordinate conditions. The relaxed counts are evaluated by transfer recurrences on paths and cycles. Explicit analytic estimates prove the comparison for $g\\ge837$; exact finite comparisons, combining transfer coefficients with analytic bounds, cover $1\\le g\\le836$. These computations do not require a census of all semigroups in the finite range. The stronger Fibonacci inequality is not established by this argument.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38218v1",
+    "categories": [
+      "math.AP"
+    ],
+    "authors": [
+      "Zhi-Yun Tang",
+      "Ying Lv"
+    ],
+    "title": "A Sharp Subcritical Existence Criterion and Critical Limits for Hardy--Sobolev Equations with Competing Nonlinearities",
+    "abstract": "We study positive finite-energy solutions of a Dirichlet problem with competing Hardy--Sobolev nonlinearities on a bounded connected $C^2$ domain in $\\mathbb R^N$ ($N\\geq3$) with a boundary singularity. The source and absorption terms are $|x|^{-s_2}u^{q-1}$ and $-\u03bb|x|^{-s_1}u^{p-1}$, respectively, where $0\\leq s_1<s_2<2$, $2<q<p<2^*(s_1)$ and $q\\leq2^*(s_2)$, with $2^*(s)=2(N-s)/(N-2)$. For $q<2^*(s_2)$ we establish a sharp existence criterion: the problem has a positive solution for every $\u03bb>0$ if and only if \\[ q>q_0(p):=2+\\frac{2-s_2}{2-s_1}(p-2). \\] No star-shapedness or curvature sign condition is required. The main tool is a localized Pohozaev identity based on a boundary-tangent vector field, which gives a bound on the Dirichlet energy of positive solutions in terms of their energy levels when $q>q_0(p)$. For fixed $2^*(s_2)<p<2^*(s_1)$, the estimate is uniform as $q$ approaches $2^*(s_2)$ from below and $\u03bb$ varies in compact subsets of $(0,\\infty)$. Under the additional conditions of negative mean curvature at the singular point and $p<2^*(s_1)-2/(N-2)$, subcritical approximation yields a positive critical solution for every $\u03bb>0$, and the least energy among positive critical solutions is attained. For fixed $2^*(s_2)<p<2^*(s_1)$ and $\u03bb>0$, if the critical problem has no positive solution, the maxima of positive subcritical solutions diverge and every choice of maximum point tends to the singular point as $q$ approaches $2^*(s_2)$. For solutions at the least mountain-pass level and least-energy positive solutions, we also determine the limiting energy and concentration measures.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38433v1",
+    "categories": [
+      "math.ST"
+    ],
+    "authors": [
+      "Xiao Huang"
+    ],
+    "title": "A Unified Theory of Scale",
+    "abstract": "Spatial data are often released by zone: a fine-scale field is averaged within zones under a support measure (area, population or sampling weights). Writing within-zone averaging as a conditional expectation given a sub-sigma-algebra, we study how far zonal statistics can reflect fine-scale relationships. (A) For data-dependent zonings of an atomless support measure, if the two variables are not exactly linearly related, then for any number of zones $k\\geq 3$ and any prescribed zone weights the zonal correlation attains every value in $[-1,1]$; with connected zones in the unit square every value can be approached arbitrarily closely. (B) For any zoning, the deviation of the zonal correlation from the fine-scale correlation $\u03c1$ is bounded explicitly in terms of $\u03c1$ and the within-zone variance shares, and the bound is attained whenever it does not exceed $1-|\u03c1|$; for Lipschitz fields the bound is of second order in the zone diameter, whereas for rough stationary fields the deviation can be of first order. (C) For data-independent zoning designs and jointly stationary fields, the design-level zonal correlation is a weighted average of the real coherence times a factor at most one. It takes the same non-zero value for all connected zone shapes and their mixtures if and only if the two spectra are proportional and the co-spectrum is a non-zero multiple of either (the intrinsic correlation model); if this fails and the fine-scale correlation is non-zero, some design with at most two connected zone shapes deviates, and equal correlations on finitely many designs never certify the condition. We also give an orthogonal scale decomposition along nested hierarchies, identification intervals for the fine-scale covariance from zonal data alone, sharp for atomless support measures, and a condition for macro interventions on zone means to be well defined. All results are proved in full.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38423v1",
+    "categories": [
+      "math.AC"
+    ],
+    "authors": [
+      "Felix Gotti",
+      "Keshav Karumbu",
+      "Hyun-Jin Kim",
+      "Vincent Wang"
+    ],
+    "title": "Factorization in rational monogenic semidomains II",
+    "abstract": "For $q \\in \\mathbb{Q}_{> 0}$, let $S_q := \\mathbb{N}_0[q]$. We investigate divisibility and factorization in the multiplicative monoid $S_q^*$. We characterize the AP, PSP, D, GL, GCD, and quasi-GCD properties, and record the equivalence of the FF, BF, and ACCP properties using earlier results. We prove that $S_q^*$ is Furstenberg if and only if its technical monoid $T_q$ is Furstenberg. We construct explicit families of non-Furstenberg and non-atomic rational monogenic semidomains and classify strong atoms in the atomic cases. For $q < 1/2$ outside the ACCP cases, we characterize atoms and ACCP elements through unique polynomial representations and prove that the MCD and quasi-ACCP properties are equivalent. We also obtain MCD-finiteness criteria and construct pairs with arbitrarily many nonassociate MCDs in every nonfactorial case. When $\\mathsf{n}(q) > 1$, the denominator $\\mathsf{d}(q)$ has at least two distinct prime divisors, and every prime-power factor of $\\mathsf{d}(q)$ exceeds $\\mathsf{n}(q)$, we determine the atoms of $T_q$ explicitly: they are the primes dividing $\\mathsf{d}(q)$ that are smaller than $\\mathsf{n}(q)$. Consequently, $S_q^*$ is not Furstenberg, and it is MCD-finite but neither MCD nor quasi-ACCP. Finally, in the non-ACCP range, we characterize ACCP elements by a uniform bound on the coefficients of their polynomial representations.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38408v1",
+    "categories": [
+      "math.CA",
+      "math.FA"
+    ],
+    "authors": [
+      "Ziyang Jiang",
+      "Naihuan Jing",
+      "Ning Liu",
+      "Xingzhou Wang"
+    ],
+    "title": "Absolute continuity of Dunkl intertwining measures via reflection chains",
+    "abstract": "Let $W$ be a finite real reflection group and $k\\ge0$ a multiplicity function. We prove that the representing measure $\u03bc_x$ of the Dunkl intertwining operator is equivalent to Lebesgue measure on the relative interior of its support. The support is the convex hull of the orbit of $x$ under the reflections with $k>0$. This proves a conjecture of R\u00f6sler and de Jeu. We also prove that the dual intertwining measures are absolutely continuous when the roots with $k>0$ span the space.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38241v1",
+    "categories": [
+      "math.PR",
+      "math.FA"
+    ],
+    "authors": [
+      "Emily Shteynberg",
+      "Rados\u0142aw K. Wojciechowski"
+    ],
+    "title": "Stochastic completeness at infinity in terms of $\u03b1$-superharmonic functions",
+    "abstract": "We discuss criteria for stochastic completeness at infinity via $\u03b1$-superharmonic functions. In particular, we show that the existence of a uniformly positive $\u03b1$-superharmonic function for $\u03b1<0$ implies stochastic incompleteness. On the other hand, the existence of a $\u03b1$-superharmonic function going to infinity for $\u03b1>0$ is equivalent to stochastic completeness at infinity. For weakly spherically symmetric graphs, stronger versions of both statements in terms of $\u03b1$-harmonic functions become characterizations. This does not hold for general graphs.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38472v1",
+    "categories": [
+      "math.NA",
+      "math.DS"
+    ],
+    "authors": [
+      "Matthias Ehrhardt",
+      "Manh Tuan Hoang"
+    ],
+    "title": "Structure-Preserving Nonstandard Finite Difference Methods for Port-Hamiltonian Systems",
+    "abstract": "We propose a structure-preserving nonstandard finite difference (NSFD) method for linear and nonlinear port-Hamiltonian (pH) systems. It combines Mickens's nonlocal discretization rules, discrete gradients of the Hamiltonian, and structure-preserving approximations of the interconnection and dissipation operators. The key idea is to separate structural preservation (via discrete gradients) from dynamic consistency (via nonstandard denominator functions). Under symmetry and positive semidefiniteness conditions on the discrete structure operators, we prove an exact discrete power balance and discrete passivity for every solved step, and give sufficient conditions for invariance and equilibrium preservation. Continuous-time equilibria are exact equilibria of the scalar scheme's step equation. At nondegenerate energy minima, the linearized scheme is a Cayley transform that reproduces the linear stability type for every admissible positive denominator; broader stability results require explicit solvability and spectral conditions. The denominator, constructed from the spectrum of the linearized pH vector field, can reproduce characteristic frequencies, dissipation rates, or the linearized flow at an equilibrium while preserving the pH structure. Because discrete-gradient stepping is of midpoint type, the locally exact scalar denominators belong to the hyperbolic tangent family $\u03c6(h)=(2/\u03bb)\\tanh(\u03bbh/2)$, not the exponential family $\u03c6(h)=(e^{\u03bbh}-1)/\u03bb$ of Euler-type NSFD schemes; the latter would lower the order from two to one. For linear systems, exact matrix denominators yield step-dependent pH representations whose structure operators converge to the continuous ones at second order. Numerical experiments on conservative, dissipative, nonlinear, and forced benchmarks confirm the theory and quantify the gain over standard discrete-gradient integrators.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38388v1",
+    "categories": [
+      "math.OC"
+    ],
+    "authors": [
+      "Xin Chen",
+      "Weijun Xie"
+    ],
+    "title": "Asymptotic Optimality of Hexagonal Layouts in Euclidean Location--Routing",
+    "abstract": "We study the joint location of facilities and the design of a closed replenishment tour through them. Customers are uniformly distributed over a square and travel to their nearest facility. The objective is to minimize the sum of total customer travel distance and the weighted length of the replenishment tour, with all distances measured in the Euclidean metric. We consider an asymptotic regime in which the area of the square and the number of facilities increase together at unit facility density. For every fixed routing weight, we prove that the optimal cost per facility converges to that of an optimized staggered-row layout with hexagonal service regions. We obtain this result by constructing a feasible layout and tour in the finite square and deriving a matching lower bound valid for arbitrary facility locations and visiting orders. The upper and lower bounds differ from their common leading term by at most a constant times the square root of the number of facilities and a constant, respectively.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38298v1",
+    "categories": [
+      "math.OC"
+    ],
+    "authors": [
+      "Yutian He",
+      "Beste Basciftci",
+      "Qihang Lin"
+    ],
+    "title": "Distributionally Fair Bilevel Optimization",
+    "abstract": "We study distributional fairness in stochastic bilevel optimization, where a leader's decision and a follower's scenario-dependent optimal response induce random utilities across multiple communities. We measure unfairness by the maximum pairwise squared Wasserstein distance between the communities' utility distributions and minimize this measure subject to an upper bound on the leader's expected cost. After sample average approximation, we reformulate the problem as an equivalent mixed-integer nonlinear program (MINLP). This formulation offers a direct solution approach for moderate-size instances and supplies lower bounds and a computational benchmark. Under additional structural assumptions, we use a value-function reformulation to obtain an equivalent difference-of-convex (DC) constrained problem and develop a perturbed inexact DC algorithm (DCA). A key challenge is that the lower-level value-function constraint precludes the standard Slater condition required by the complexity analyses of existing DC methods. To overcome this difficulty, we introduce a perturbation parameter into the convexified subproblems and establish a nonasymptotic iteration-complexity guarantee for finding nearly $\u03b5$-KKT points. Numerical experiments on capacity planning and a newsvendor pricing game demonstrate the effectiveness of DCA. The MINLP approach fails to find a feasible solution within the time limit for many instances, whereas DCA consistently produces high-quality solutions with small optimality gaps. For instances where MINLP finds globally optimal solutions, DCA achieves comparable solution quality with substantially less time.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38351v1",
+    "categories": [
+      "math.CO",
+      "math.AT"
+    ],
+    "authors": [
+      "Manuel Rivera",
+      "Daniel Tolosa"
+    ],
+    "title": "Goodwillie polytopes: a family of self-dual prismatic polytopes",
+    "abstract": "Families of self-dual polytopes with restricted facet types are hard to come by: for $n \\geq 3$, the $n$-simplex is the only self-dual simplicial $n$-polytope, and there are no self-dual cubical $n$-polytopes. We prove that the Goodwillie polytopes form a family of self-dual prismatic polytopes, one in each dimension. For $n\\geq3$, these do not arise as a join of two non-empty polytopes or as elongated pyramids (standard constructions for producing new self-dual polytopes from old ones). For each polytope in the family, we describe an explicit regular decomposition into prisms and give a closed formula for its $f$-polynomial. Finally, we show that Goodwillie polytopes arise as unions of prisms in a cell complex modeling the bar resolution of the path algebra of a simplicial complex: they are the images of generators of a smaller resolution under a quasi-isomorphism into the bar resolution.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38318v1",
+    "categories": [
+      "math.ST",
+      "stat.AP"
+    ],
+    "authors": [
+      "David A. Stephens"
+    ],
+    "title": "G-estimation for Dynamic Treatment Regimes",
+    "abstract": "The method of G-estimation in the single and multiple interval setting is discussed, and applications to the design of optimal dynamic treatment regimes are given. We consider cases of binary treatments, treatments lying in a finite set, or where treatment can take arbitrary continuous values. Crucial in the construction is the idea that there is a baseline `zero' level of treatment against which responses to other treatments are compared. For continuous treatments, the numerical value zero provides this baseline. For discrete-valued treatments, we choose a baseline from amongst the list of treatment levels. G-estimation for dynamic regimes proceeds by proposing expected (counterfactual) response models relative to the response at baseline treatment.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38260v1",
+    "categories": [
+      "math.FA"
+    ],
+    "authors": [
+      "Daniel N\u00fa\u00f1ez-Alarc\u00f3n",
+      "Daniel Marinho Pellegrino",
+      "Diana Marcela Serrano-Rodr\u00edguez"
+    ],
+    "title": "Sharp constants in the quantitative Schur property",
+    "abstract": "We answer a question of C\u00fath and Kalenda by showing that, for every $c\\ge1$, every $c$-strong Schur Banach space is $(2c+1)$-Schur and that the constant $2c+1$ is optimal. Over either scalar field, we determine the full range of pairs of optimal constants for the quantitative Schur inequality and its subsequence version. The admissible pairs $(a,b)$ are exactly those satisfying $1\\le a\\le b\\le2a+1$, and each is realized by an equivalent norm on $\\ell_1$. We also answer a question of Kalenda concerning a sufficient condition for the $1$-Schur property.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38249v1",
+    "categories": [
+      "math.AP",
+      "math.NA"
+    ],
+    "authors": [
+      "Julian Fernandez Bonder"
+    ],
+    "title": "The high activation energy limit of an equidiffusional flame model: rate of convergence and a convergent front-following scheme",
+    "abstract": "We study the high activation energy limit of an equidiffusional model of premixed flames, whose limit is a free boundary problem for the heat equation in which the free boundary condition depends on perturbations of order $\\varepsilon$ of the data. We prove a rate of convergence for this singular limit, of order $\\varepsilon$ up to a logarithm, by means of explicit barriers whose error does not depend on the strictness of the super- and subsolutions that they approximate. The same barriers, evaluated on a mesh, are discrete barriers for a monotone scheme: for radial data, and a perturbation that need not be constant, we prove that a fully discrete scheme, on meshes with a fine band that follows the front with a prescribed velocity, converges to the solution of the free boundary problem, with an explicit error bound. Numerical experiments, including a perturbation that is not constant, illustrate the rate and the scheme.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38237v1",
+    "categories": [
+      "math.OC",
+      "eess.SY"
+    ],
+    "authors": [
+      "Ryan S. Johnson",
+      "Adnane Saoud",
+      "Ricardo G. Sanfelice"
+    ],
+    "title": "Robust Finite-time Parameter Estimation for Nonlinear Systems with Linear Parametric Uncertainty",
+    "abstract": "We consider the problem of estimating a vector of unknown constant parameters for a class of continuous-time systems with nonlinear dynamics that depend linearly on the unknown parameters. We propose a hybrid estimation algorithm -- that is, an algorithm whose state variables exhibit both continuous (flow) and discrete (jump) evolution -- that, under excitation over only a finite interval, guarantees finite-time convergence of the parameter estimate to the true value. Furthermore, we show that the parameter estimate is robust with respect to noise in the measurements of the plant state. Simulation results including a spacecraft application show the merits of the proposed approach.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38122v1",
+    "categories": [
+      "math.PR"
+    ],
+    "authors": [
+      "Igor Kleiner"
+    ],
+    "title": "Exact Finite-Horizon Difference Prophet Inequalities for Randomized Single-Threshold Rules",
+    "abstract": "Consider the sequential selection of one of several independent and identically distributed observations from a known law on $[0,1]$. Before the final observation, a single-threshold rule accepts the first value above the threshold and randomizes at equality. If no such acceptance occurs, it takes the last observation. Goldenshluger, Malinovsky and Zeevi express the sharp worst-case difference between the expected maximum and the best expected reward of such a rule as the value of an infinite zero-sum game. We solve this game for every horizon of at least two observations. One scalar equation determines a minimax-optimal quantile, and the unique least-favorable distribution has three atoms. The sharp constants increase strictly to $0.1736372853\\ldots$. We derive their leading logarithmic finite-horizon correction and give an explicit quantile rule that guarantees the limiting bound at every horizon.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38121v1",
+    "categories": [
+      "math.GM"
+    ],
+    "authors": [
+      "Irfan Ahmed",
+      "Shallu Sharma",
+      "Sahil Billawria"
+    ],
+    "title": "On accelerated hybrid self-correcting contractions with convergence analysis in b-metric spaces",
+    "abstract": "In this paper, we introduce and investigate a class of accelerated hybrid self- correcting contractions in the setting of b-metric spaces. The proposed contractive condition incorporates Banach, Kannan and Chatterjea type distance terms with a non-linear geometric mean component, all adjusted to accommodate the relaxed triangle inequality inherent in b- metric spaces. Under suitable contractive assumptions, we establish existence and uniqueness results in complete b-metric spaces. Furthermore, we investigate the convergence behaviour of the associated Picard iteration and derive explicit error estimates that reflect the influence of the b-metric constant. An example is presented to demonstrate that the proposed class non-trivially extends both the classical Banach contraction principle and the original AHSC framework to the b-metric setting. Finally, we apply the established results to a non-linear Fredholm integral equation, illustrating their relevance to the existence and uniqueness of solutions of non-linear integral equations.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38084v1",
+    "categories": [
+      "math.CO",
+      "math.DS"
+    ],
+    "authors": [
+      "Cheng Zeng",
+      "Qingcheng Zeng",
+      "Yumei Xue"
+    ],
+    "title": "Grid complexity for two-dimensional words",
+    "abstract": "For a two-dimensional word \\(\u03b1\\), let \\(G_\u03b1(m,n)\\) be the largest number of patterns occurring on translates of a Cartesian product of \\(m\\) horizontal and \\(n\\) vertical coordinates. We compare this grid complexity with rectangular block complexity and maximal pattern complexity. We prove that \\(G_\u03b1(m,n)=2mn\\) for binary interval codings of circle rotations with two irrational coordinate increments and for the Kamae--Xue word. For binary simple Toeplitz words, the same formula holds for all \\(m,n\\) if and only if neither coordinate direction is periodic. We also relate grid complexity to sequence entropy. For binary words, positive grid entropy is equivalent to \\(G_\u03b1(m,n)=2^{mn}\\) for every \\(m,n\\). The Pascal word attains this maximum although its square block complexity is \\(O(n^2)\\).",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38073v1",
+    "categories": [
+      "math.CV"
+    ],
+    "authors": [
+      "Augustin Mouze"
+    ],
+    "title": "Universality of general Dirichlet series with respect to partial sums",
+    "abstract": "This paper investigates the universal approximation properties of general Dirichlet series $\\sum_{n\\geq 1} a_n e^{-\u03bb_n s}$ absolutely convergent in the half-plane $\\{\\Re(s)>0\\}$ under the condition $\u03bb_{n+1}-\u03bb_n \\to 0$. We establish the existence of such series whose partial sums exhibit universal approximation on the closed left half-plane $\\{\\Re(s)\\leq 0\\}$. Furthermore, we prove that the Riesz typical means of these universal series preserve the universal approximation property, which gives, in particular, the automatic universality of logarithmic means of universal ordinary Dirichlet series. We also construct general Dirichlet series absolutely convergent in $\\{\\Re(s)>0\\}$ that possess the universal approximation property on a restricted strip $\\{\\Re(s)\\leq 0\\}$ while their partial sums diverge to infinity for almost every $s$ in $\\{\\Re(s)<\u03c3\\}$.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38063v1",
+    "categories": [
+      "math.FA"
+    ],
+    "authors": [
+      "Chenning Xu"
+    ],
+    "title": "Tracial Joint Spectral Measures For Nearly Commuting Matrices",
+    "abstract": "Tracial joint spectral measures are measures on the plane and originally introduced by Hein\u00e4vaara to prove certain trace inequalities for two matrices. Hein\u00e4vaara gave complicated formulas for the density and singular part of the measure with respect to Lebesgue measure, involving the eigenvalues of an intermediate matrix. We study the density when the matrices nearly commute. We find a low dimensional approximation of the density and prove geometric properties of the support of density. Specifically, we prove the support is located near certain lines up to the first order. Up to order 3/2, the support resembles a union of ellipses, and we find formulas for the ellipses.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38057v1",
+    "categories": [
+      "math.CA",
+      "cs.IT",
+      "math.CO"
+    ],
+    "authors": [
+      "Alex Iosevich",
+      "Thang Pham",
+      "Nguyen D. Quan",
+      "Steven Senger",
+      "Boqing Xue"
+    ],
+    "title": "Frostman random variables, entropy inequalities, and applications",
+    "abstract": "We introduce jointly and conditionally Frostman random variables and study the growth of the dyadic entropies of $X+Y$ and $f(X,Y)$, where $f(x,y)$ is any real polynomial that is not a function of a single affine coordinate. This restriction cannot be removed, since entropy expansion fails for such functions even when the inputs are independent and Frostman. Under conditional Frostman bounds, we obtain, for every $0<s<1$, an explicit gain over $sn$ in the larger of the two output entropies. Under joint Frostman bounds, both output entropies may equal $sn+O(1)$, and we prove expansion once the average marginal entropy is included in the maximum. Uniformly over this class of polynomials, the sharp leading coefficients are $\\frac{1+3s}{4}$ for $\\frac{3}{4}\\le s<1$ in the joint setting and $\\frac{1+2s}{3}$ for $\\frac{2}{3}\\le s<1$ in the conditional setting, and we classify the polynomials for which the sharp conditional coefficient improves to $\\frac{1+s}{2}$ when $\\frac{3}{4}\\le s<1$. As applications, we recover the known discretized sum--product exponents under uniform Frostman nonconcentration and extend the corresponding entropy estimates to pairs of polynomial images.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38053v1",
+    "categories": [
+      "math.GM"
+    ],
+    "authors": [
+      "Luc Rams\u00e8s Talla Waffo"
+    ],
+    "title": "Interpolation of Reciprocal Powers and Complete Exponential Bell Polynomials",
+    "abstract": "We study the polynomials $P_n^{(m)}$ of degree at most $n$ that interpolate the reciprocal power $x^{-m}$ at the consecutive positive integers $1,\\ldots,n+1$. A formal inversion of the normalized nodal polynomial yields an explicit representation in terms of complete exponential Bell polynomials evaluated at generalized harmonic numbers. We derive recurrences in both the degree and the power index, an operator-theoretic representation, a Newton expansion, and generating functions involving the polylogarithm and the Gauss hypergeometric function. A weighted sum of the interpolation polynomials is expressed through the Hurwitz zeta function (or the digamma function when $m=1$), yielding absolutely convergent series for integer zeta values in terms of monomial coefficients. We extend the same interpolation family to Dirichlet beta values, obtaining a fixed-monomial-coefficient formula with explicit rational weights independent of the power index, as well as special-value and polylogarithmic representations. The same framework recovers Connon's Bell-polynomial identity and connects it with multiple zeta-star values. Finally, we prove that every zero lies in the open right half-plane, classify the real zeros and establish simplicity for $m=1$, and derive a local scaling limit governed by the normalized incomplete gamma function. The corresponding asymptotic expansions of the zeros involve ordinary zeta values. For fixed degree, we also establish eventual real-rootedness as the power index tends to infinity, with an explicit sufficient bound.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38040v1",
+    "categories": [
+      "math.GM"
+    ],
+    "authors": [
+      "Frank J. Hall",
+      "Rachid Marsli",
+      "Michael Stewart"
+    ],
+    "title": "An application of the geometry of complex polynomials in the theory of location of matrix eigenvalues",
+    "abstract": "Let A be an n by n complex matrix with k known eigenvalues. In this work, it is shown how to use those k eigenvalues to obtain a localization region of the remaining (n-k) eigenvalues of A. As a consequence, a clustering theorem is obtained. Other related ideas are discussed. Small examples and illustrations are given to illustrate the general principals. A larger symmetric example shows that the method can be used to identify larger features of the spectrum, such as spectral gaps, using a relatively small number of eigenvalues computed by the Lanczos algorithm.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38482v1",
+    "categories": [
+      "math.MG",
+      "math-ph",
+      "math.CO",
+      "math.NT"
+    ],
+    "authors": [
+      "Avi Mehra"
+    ],
+    "title": "Local maxima of the rank-two Rankin invariant in dimension four",
+    "abstract": "The rank-four Euclidean lattices that locally maximize the least squared area of a rank-two sublattice at fixed covolume are $A_4$, $A_4^*$ and $D_4$, up to similarity. Among any nine minimum planes of a rank-four lattice, three share a line and span the ambient space, or lie in a three-dimensional subspace and have zero common intersection. The bound is sharp, and the eight-plane configuration avoiding both patterns is unique up to equivalence and occurs in $D_4$. An index bound for six independent minimum bivectors reduces the classification to an exact finite search. For $D_5$, ten independent minimum bivectors generate a sublattice of the exterior square of index at most four. The selections attaining four form eighteen orbits under lattice automorphisms, only three of which contain six independent minimum bivectors from a copy of $D_4$. In $D_n$ the indices of independent minimum bivectors are unbounded as $n$ grows.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38410v1",
+    "categories": [
+      "math.AP",
+      "math.FA"
+    ],
+    "authors": [
+      "F. Sukochev",
+      "R. Tastankul",
+      "K. Tulenov",
+      "D. Zanin"
+    ],
+    "title": "Convolution on quantum tori II: Noncommutative version of O'Neil inequality and its applications to fractional Sobolev embeddings",
+    "abstract": "We prove a sharp O'Neil-type rearrangement inequality for operator convolution on quantum tori, with optimal constant one. We apply this inequality to obtain convolution estimates in Lorentz and Besov--Lorentz spaces, including logarithmic limiting estimates. We also study Sobolev and Besov spaces built on symmetric operator spaces and establish fractional Sobolev embeddings and Besov multiplication estimates. Finally, we apply these results to fractional diffusion and prove local well-posedness for semilinear heat equations.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38287v1",
+    "categories": [
+      "math.DG"
+    ],
+    "authors": [
+      "Jos\u00e9 Luis Carmona Jim\u00e9nez",
+      "Marco Castrill\u00f3n L\u00f3pez",
+      "Eugenia Loiudice"
+    ],
+    "title": "An Ambrose-Singer Theorem for non-regular cohomogeneity one Riemannian manifolds",
+    "abstract": "We compare two known classes of connections characterizing regular cohomogeneity one Riemannian manifolds and observe that in the non-regular case, these connections cannot always be extended from the principal set to the entire manifold. Finally, we prove that, on a complete connected Riemannian manifold, a closed singular Riemannian foliation of codimension one, with simply-connected principal set and without exceptional leaves, is the orbit foliation of a cohomogeneity one Riemannian manifold if and only if its principal set admits a connection belonging to one of the two mentioned classes. Furthermore, we give an explicit example illustrating that in presence of a exceptional leaf, this result does not hold.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38386v1",
+    "categories": [
+      "math-ph",
+      "hep-th"
+    ],
+    "authors": [
+      "Eli Hawkins",
+      "Kasia Rejzner",
+      "Stav Zalel"
+    ],
+    "title": "Causal set QFT from deformation quantisation",
+    "abstract": "We explicitly show the equivalence between three approaches to constructing QFT expectation values on a causal set: the operator approach, the path-integral approach and the algebraic approach (using deformation quantisation). In the algebraic approach, observables are modelled as polynomial functionals of off-shell field configurations, and quantisation maps translate star products of functionals into products of field operators; in-in correlators are computed using M\u00f8ller operators, while in-out correlators and matrix elements between particle states use the time-ordering operator applied to the formal $S$-matrix. Evaluating M\u00f8ller operators on a causal set is tractable, and we give examples of how it can be done in practice. We compare diagrammatic computations of M\u00f8ller operators and expectation values of field operators, emphasizing the equivalence of the approaches. We give a double path integral expression for the vacuum expectation value of a M\u00f8ller operator and, more generally, for in-in correlators of anti-causally and causally ordered products of interacting fields. Unlike in the continuum, both sides of these identities are independently well defined.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38348v1",
+    "categories": [
+      "math.CO"
+    ],
+    "authors": [
+      "Yiwen Chen",
+      "Amy Wiebe"
+    ],
+    "title": "Non-realizability of 4091 topological prismatoids",
+    "abstract": "Motivated by the search for small counterexamples to the Hirsch conjecture, Criado and Santos constructed a collection of topological prismatoids whose associated simplicial spheres violate the Hirsch bound. If any of the sufficiently small examples admits a convex realization, then it could lead to a counterexample in lower dimensions than those previously constructed. However, the realizability of these prismatoids was left as an open question. Subsequent work by Pfeifle and by Gouveia, Macchia, and Wiebe established non-realizability for subsets of the collection. In this paper, we use linear programming to show that all 4091 prismatoids from Criado and Santos are non-realizable. By adapting the computational framework of Gouveia, Macchia, and Wiebe, we obtain exact non-realizability certificates for every prismatoid in the collection. Remarkably, these certificates require only products of at most two polynomials with each of degree at most three. Our results rule out all 4091 prismatoids as potential sources of convex counterexamples to the Hirsch conjecture, closing the realizability question for this collection.",
+    "date": "12-01"
+  },
+  {
+    "link": "https://arxiv.org/pdf/2611.38483v1",
+    "categories": [
+      "math.AP",
+      "math-ph"
+    ],
+    "authors": [
+      "Baoli Hao",
+      "Fanze Kong",
+      "Chun Liu"
+    ],
+    "title": "Global Dynamics of Finite-Energy Weak Solutions to a Poisson-Nernst-Planck-Navier-Stokes System with Interspecies Drag and Steric Effects",
+    "abstract": "The Poisson-Nernst-Planck equations provide a continuum framework for ionic transport driven by diffusion and electrostatic forces in electrolytes. Using the energetic variational approach, we derive a Poisson-Nernst-Planck-Navier-Stokes system that couples ionic transport with the flow of an incompressible viscous solvent and incorporates steric interactions and interspecies drag. The resulting ionic mobility matrix is non-diagonal, and the solvent dynamics are coupled to ionic transport through electrostatic forces. On a smooth bounded domain $\u03a9\\subset\\mathbb R^d$, $1\\leq d\\leq3$, we establish the global existence of finite-energy weak solutions for compatible initial data, including ionic vacuum. We further establish exponential convergence of finite-energy weak solutions to the constant equilibrium using an entropy-dissipation inequality. The existence proof uses a coupled implicit time discretization, a Galerkin approximation of the solvent velocity, and compactness arguments. For small perturbations of the equilibrium, we also establish global existence and uniqueness of strong solutions with exponential decay.",
+    "date": "12-01"
+  }
+]
